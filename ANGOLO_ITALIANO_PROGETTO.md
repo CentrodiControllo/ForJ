@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.12 — 12 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.13 — 12 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -190,7 +190,7 @@ Nuovo vocab.js; aggiornati app.js, style.css, index.html. Conservati termini sal
 - In Storie → Un australiano in Italia → Leggi soltanto, usare Successivo dopo il quarto paragrafo. Se le prime quattro lezioni sono complete, selezionare A2 e aprire Lezione quotidiana. In Esercizi si può selezionare direttamente «Una fotografia misteriosa · Una camera per due».
 - Verifiche locali superate con Node e Chrome headless, su dati di prova. Sintassi di tutti gli script, confronto integrale delle prime quattro unità con Git, lettura dal termine del capitolo 1, conteggio separato dei due capitoli e delle otto lezioni, completamento delle nuove lezioni alternando IT/EN. Due percorsi con risposte accettate ed errate, comparsa dei collegamenti e verifica degli identificativi delle schede. Edge senza esito verificabile. Restano da collaudare riapertura, navigazione di ritorno dal manuale, dispositivi mobili e regressioni generali.
 - Ripristino del codice precedente tramite cronologia Git (2f932f8). Nessuna modifica a CSS, archivi o chiavi di salvataggio. Git non conserva i dati personali del browser.
-- Piano A2, 8 unità su 80. Indice approvato di *Un australiano in Italia* (obiettivo circa 20.000 parole narrative).
+- Piano A2, 12 unità su 80. Indice approvato di *Un australiano in Italia* (obiettivo circa 20.000 parole narrative).
 
 1. Un arrivo inaspettato
 2. Una fotografia misteriosa
@@ -216,3 +216,9 @@ Nuovo vocab.js; aggiornati app.js, style.css, index.html. Conservati termini sal
 ### 12/12/2026 — v0.12 · Un romanzo per livello
 Il catalogo in app.js e il piano della sezione 5 seguono la selezione approvata. Priorità alla continuità narrativa, alla revisione linguistica e alla qualità degli esercizi. A2 mantiene 20 capitoli previsti e 8 unità già pubblicate. B1, B2 e C1 sono in preparazione. La biblioteca personale resta indipendente e senza vincoli per livello. Aggiornata la versione di app.js in index.html. Stato precedente recuperabile dal commit b477808.
 Verifiche superate in Chrome con dati temporanei. Quattro schede complessive e una per ciascun filtro in IT e EN, ripresa dal capitolo 1, completamento del capitolo 2 e conteggi separati. Sintassi di app.js verificata con Node.
+
+### 12/12/2026 — v0.13 · Una notte a Napoli
+- Capitolo 3 in lessons-data.js, da australia-3-1 a australia-3-4. Le quattro letture contano 202, 205, 214 e 223 parole. In totale 28 voci IT/EN e 40 domande in 16 blocchi con spiegazioni bilingui e riferimenti al manuale. Aggiornati avviso IT/EN in app.js e versioni delle risorse in index.html.
+- Se le prime otto lezioni sono complete, aprire Lezione quotidiana in A2. Per leggere senza modificare i progressi di studio usare Storie → Leggi soltanto. Per scegliere subito la nuova unità aprire Esercizi → Completa il testo → Una notte a Napoli · Tre anni e un mese.
+- Verificati sintassi JS, integrità delle otto unità precedenti e opzioni di risposta. Corretta una soluzione non allineata alla domanda sulla durata. Test locali in Chrome con dati temporanei, filtri IT/EN, passaggio da 2 a 3 capitoli letti e da 8 a 12 lezioni, risposte valide, errori e comparsa dei link grammaticali. Collaudo generale su altri dispositivi ancora aperto. Versione precedente 9844611.
+- Prossimo capitolo previsto «Il mercato del mattino». La data sul foglio resta da collegare alle fotografie.

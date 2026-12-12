@@ -1,4 +1,4 @@
-/* Contenuti originali: Un australiano in Italia, capitoli 1 e 2. */
+/* Contenuti originali: Un australiano in Italia, capitoli 1–3. */
 const italianUnits=[
   {
     "id": "australia-1-1",
@@ -1460,6 +1460,767 @@ const italianUnits=[
             "why": [
               "Dietro indica la posizione della bambina rispetto alla borsa. L’identità è ancora incerta.",
               "Dietro locates the girl behind the bag. Her identity is still uncertain."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-3-1",
+    "story": 0,
+    "chapter": 3,
+    "part": 1,
+    "title": "Una notte a Napoli · Tre anni e un mese",
+    "text": "«Tre anni e un mese. Perché?»\n\n«Ti mando una foto. Guarda la bambina.»\n\nOliver aspetta. Sente sua madre accendere la luce e aprire un cassetto.\n\n«Gli occhiali, mamma?»\n\n«No, il cioccolato. Ormai sono sveglia.»\n\nPer la prima volta da quando è arrivato in Italia, Oliver ha voglia di tornare a casa. Vuole sedersi sul letto di sua madre e dividere con lei quella tavoletta di cioccolato alle nocciole.\n\n«Scommetto che quella bambina sono io», dice sua madre.\n\n«Davvero?»\n\n«Scherzo, amore. A tre anni vivevo già a Sydney. Sono nata qui. La prima volta che ho preso un aereo avevo ventidue anni.»\n\nOliver guarda di nuovo la bambina. Ha i capelli scuri, corti davanti, proprio come sua madre nelle vecchie foto. Anche il vestito a fiori è uguale. Di questo è sicuro. C’è una foto di sua madre con quel vestito sulla porta del frigorifero, sotto una calamita a forma di pera.\n\n«Forse la data sul foglio non è la data della foto», dice.\n\n«O forse ci sono due vestiti uguali. Oliver, lo sai che ora è qui?»\n\nLui fa il conto sulle dita. «Scusa, mamma. Buonanotte.»\n\n«Aspetta. Prima di dormire, mi fai un favore? Apri la finestra.»\n\n«Adesso?»\n\n«Sì. Voglio sentire Napoli.»",
+    "words": [
+      [
+        "cassetto",
+        "drawer"
+      ],
+      [
+        "ormai",
+        "by now"
+      ],
+      [
+        "dividere",
+        "to share"
+      ],
+      [
+        "nocciole",
+        "hazelnuts"
+      ],
+      [
+        "frigorifero",
+        "fridge"
+      ],
+      [
+        "calamita",
+        "magnet"
+      ],
+      [
+        "mi fai un favore?",
+        "can you do me a favour?"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "La madre di Oliver {0} la luce. A tre anni {1} già a Sydney. Oliver ricorda una foto {2} porta del frigorifero. Nella foto sua madre porta {3} vestito a fiori.",
+        "items": [
+          {
+            "grammar": "present",
+            "options": [
+              "accendono",
+              "accendiamo",
+              "accende"
+            ],
+            "answer": "accende",
+            "why": [
+              "La madre è il soggetto singolare di accende.",
+              "The subject of accende is one person, his mother."
+            ]
+          },
+          {
+            "grammar": "imperfect",
+            "options": [
+              "vivevamo",
+              "viveva",
+              "vivevano"
+            ],
+            "answer": "viveva",
+            "why": [
+              "Viveva descrive dove abitava la madre da piccola.",
+              "Viveva describes where his mother lived as a child."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "sulla",
+              "sul",
+              "sulle"
+            ],
+            "answer": "sulla",
+            "why": [
+              "Su e la si uniscono davanti a porta.",
+              "Su and la combine before porta."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "options": [
+              "uno",
+              "una",
+              "un"
+            ],
+            "answer": "un",
+            "why": [
+              "Vestito inizia con v e richiede un.",
+              "Use un before the masculine noun vestito, which starts with v."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "imperfect",
+            "prompt": "I was three years old.",
+            "answers": [
+              "Avevo tre anni",
+              "Io avevo tre anni",
+              "Avevo 3 anni",
+              "Io avevo 3 anni"
+            ],
+            "why": [
+              "Per dire l’età nel passato si usa spesso l’imperfetto di avere.",
+              "For age in the past, Italian often uses the imperfect of avere."
+            ]
+          },
+          {
+            "grammar": "expressions",
+            "prompt": "Can you do me a favour?",
+            "answers": [
+              "Mi fai un favore",
+              "Puoi farmi un favore",
+              "Mi puoi fare un favore",
+              "Potresti farmi un favore",
+              "Mi potresti fare un favore"
+            ],
+            "why": [
+              "In una richiesta informale basta anche il presente «mi fai».",
+              "In a casual request, the present tense “mi fai” is enough."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "adjectives",
+            "prompt": "La bambina ha i capelli scure.",
+            "answers": [
+              "La bambina ha i capelli scuri"
+            ],
+            "why": [
+              "Capelli è maschile plurale, quindi scuri.",
+              "Capelli is masculine plural, so use scuri."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "La madre di Oliver è nato a Sydney.",
+            "answers": [
+              "La madre di Oliver è nata a Sydney"
+            ],
+            "why": [
+              "Con essere, nata concorda con madre.",
+              "With essere, nata agrees with madre."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "past",
+            "prompt": "Quando ha preso il primo aereo la madre di Oliver?",
+            "options": [
+              "A ventidue anni.",
+              "A tre anni.",
+              "Un mese fa."
+            ],
+            "answer": "A ventidue anni.",
+            "why": [
+              "«Ho preso» indica il viaggio. La madre precisa che allora aveva ventidue anni.",
+              "“Ho preso” refers to the trip. She says she was twenty-two at the time."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "prompt": "Dove ha già visto Oliver un vestito uguale?",
+            "options": [
+              "In un cassetto della pensione.",
+              "In una vetrina a Napoli.",
+              "In una foto sul frigorifero."
+            ],
+            "answer": "In una foto sul frigorifero.",
+            "why": [
+              "La foto è sulla porta del frigorifero, sotto una calamita.",
+              "The photo is on the fridge door, under a magnet. Sulla means on the."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-3-2",
+    "story": 0,
+    "chapter": 3,
+    "part": 2,
+    "title": "Un minuto di Napoli",
+    "text": "Oliver esce sul balcone con il telefono. Sotto di lui la strada è piena di gente. Proprio in quel momento, nella strada sotto la pensione, un uomo accende un motorino. Il motore fa un rumore terribile. L’uomo parte, gira l’angolo e torna indietro.\n\n«Bello, vero?» dice Oliver.\n\nNessuna risposta. La chiamata è finita. Un secondo dopo arriva un messaggio.\n\n«Ho sentito benissimo il motorino. Ora posso dormire. Un bacio.»\n\nOliver resta sul balcone. Di fronte, una signora stende un lenzuolo giallo. Per un momento il lenzuolo copre tutta la finestra. Poi, sotto il bordo, appaiono due piedi piccoli. Una voce di bambino conta fino a dieci.\n\n«Dove sei?» chiede la signora.\n\nDa dietro il lenzuolo arriva una risata.\n\nOliver prende il telefono e cerca il nome di sua madre. Tiene il dito sul piccolo microfono. Il bambino ride ancora, la signora grida «Ti ho trovato!» e da una cucina arriva il rumore di un frullatore.\n\nQuando sullo schermo appare il numero sessanta, Oliver alza il dito. Ascolta il suo primo minuto di Napoli. Alla fine sente anche una voce molto vicina, una voce che conosce bene.\n\n«Sotto il lenzuolo», dice piano in italiano.\n\nÈ la sua. Ha parlato senza pensare prima alle parole in inglese.",
+    "words": [
+      [
+        "motorino",
+        "scooter"
+      ],
+      [
+        "girare l’angolo",
+        "to turn the corner"
+      ],
+      [
+        "di fronte",
+        "opposite"
+      ],
+      [
+        "stende un lenzuolo",
+        "hangs out a sheet"
+      ],
+      [
+        "risata",
+        "laugh"
+      ],
+      [
+        "frullatore",
+        "blender"
+      ],
+      [
+        "piano",
+        "softly"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Un uomo passa {0} motorino. Una signora stende un lenzuolo {1}. Sotto il lenzuolo {2} due piedi. Oliver {3} il dito sul microfono.",
+        "items": [
+          {
+            "grammar": "prepositions",
+            "options": [
+              "allo",
+              "in",
+              "nel"
+            ],
+            "answer": "in",
+            "why": [
+              "Per il mezzo di trasporto si dice in motorino, come in macchina.",
+              "Use in motorino for travelling by scooter, just as you use in macchina for travelling by car."
+            ]
+          },
+          {
+            "grammar": "adjectives",
+            "options": [
+              "giallo",
+              "gialla",
+              "gialle"
+            ],
+            "answer": "giallo",
+            "why": [
+              "Lenzuolo è maschile singolare.",
+              "Lenzuolo is masculine singular, so use giallo."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "appare",
+              "appari",
+              "appaiono"
+            ],
+            "answer": "appaiono",
+            "why": [
+              "Il soggetto viene dopo il verbo. Due piedi richiede il plurale.",
+              "The subject follows the verb. Two feet require the plural appaiono."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "teniamo",
+              "tiene",
+              "tengono"
+            ],
+            "answer": "tiene",
+            "why": [
+              "Con Oliver si usa tiene, forma irregolare di tenere.",
+              "Oliver takes tiene, an irregular form of tenere."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "The child is under the sheet.",
+            "answers": [
+              "Il bambino è sotto il lenzuolo",
+              "Il bimbo è sotto il lenzuolo",
+              "Il bambino sta sotto il lenzuolo",
+              "Il bimbo sta sotto il lenzuolo",
+              "Il bambino si trova sotto il lenzuolo"
+            ],
+            "why": [
+              "Sotto indica la posizione. Qui segue direttamente il lenzuolo.",
+              "Sotto describes position. Here it is followed directly by il lenzuolo."
+            ]
+          },
+          {
+            "grammar": "direct",
+            "prompt": "I found you! (speaking to the boy)",
+            "answers": [
+              "Ti ho trovato",
+              "Ti ho trovato io",
+              "Io ti ho trovato",
+              "T’ho trovato"
+            ],
+            "why": [
+              "Ti indica il bambino e precede ho trovato.",
+              "Ti refers to the boy and comes before ho trovato."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "present",
+            "prompt": "Il bambino ridono ancora.",
+            "answers": [
+              "Il bambino ride ancora"
+            ],
+            "why": [
+              "Il bambino è una persona sola. Ridono si usa per più persone.",
+              "One child takes ride. Ridono is for several people."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "prompt": "Oliver apre il porta del balcone.",
+            "answers": [
+              "Oliver apre la porta del balcone"
+            ],
+            "why": [
+              "Porta è un nome femminile e vuole la.",
+              "Porta is feminine and takes la."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "adverbs",
+            "prompt": "Che cosa sente bene la madre prima di dormire?",
+            "options": [
+              "Il frullatore.",
+              "La risata del bambino.",
+              "Il motorino."
+            ],
+            "answer": "Il motorino.",
+            "why": [
+              "Scrive «Ho sentito benissimo il motorino». Benissimo rafforza bene.",
+              "She says she heard the scooter very clearly. Benissimo is stronger than bene."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "Che cosa sorprende Oliver alla fine?",
+            "options": [
+              "Ha registrato la voce di sua madre.",
+              "Ha parlato subito in italiano.",
+              "Ha dimenticato il telefono fuori."
+            ],
+            "answer": "Ha parlato subito in italiano.",
+            "why": [
+              "«Ha parlato» indica un’azione già finita. Oliver se ne accorge solo dopo, quando ascolta.",
+              "“Ha parlato” is a completed action. Oliver only notices it afterwards when he listens."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-3-3",
+    "story": 0,
+    "chapter": 3,
+    "part": 3,
+    "title": "Il tavolo vicino alla porta",
+    "text": "Alle otto di sera Elena passa a prendere Oliver per cena. Ha ancora la borsa della scuola sulla spalla e una macchia di inchiostro sul naso. Oliver indica il suo naso. Elena guarda il naso di Oliver.\n\n«Che cosa c’è?»\n\n«Hai un po’ di blu. Qui.»\n\n«Ah. Oggi ho spiegato i colori.»\n\nA due passi dalla pensione c’è una pizzeria con un solo tavolo libero, vicino alla porta. Ogni volta che entra un cliente, Oliver deve spostare la sedia. Alla quarta volta il cameriere gli porta una pizza a forma di cuore.\n\n«Per me?» chiede Oliver.\n\n«Per la signora dietro di te. Scusa, puoi spostarti ancora un po’?»\n\nElena ride così forte che deve togliersi gli occhiali. Quando finalmente arrivano le loro pizze, Oliver le racconta la storia delle due fotografie e le fa ascoltare il minuto sul balcone.\n\n«Anche tu!» dice Elena.\n\nApre una cartella sul telefono. Dentro ci sono decine di file con nomi di città. Sceglie Londra. Oliver sente la pioggia e una donna che canta in inglese.\n\n«Mio fratello lavora in un albergo a Londra. Ogni domenica mi manda un minuto della sua giornata. Io gli mando un minuto della mia.»\n\n«E ieri? Che cosa gli hai mandato?»\n\nElena abbassa gli occhi sulla pizza. «Ieri niente. Da tre settimane, niente.»",
+    "words": [
+      [
+        "spalla",
+        "shoulder"
+      ],
+      [
+        "macchia",
+        "stain"
+      ],
+      [
+        "inchiostro",
+        "ink"
+      ],
+      [
+        "a due passi",
+        "a short walk away"
+      ],
+      [
+        "spostare",
+        "to move"
+      ],
+      [
+        "cameriere",
+        "waiter"
+      ],
+      [
+        "cartella",
+        "folder"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Elena ha una macchia {0} naso. I due amici {1} in pizzeria. Oliver sposta {2} sedia. Poi Elena {3} una cartella sul telefono.",
+        "items": [
+          {
+            "grammar": "prepositions",
+            "options": [
+              "sul",
+              "sulla",
+              "sui"
+            ],
+            "answer": "sul",
+            "why": [
+              "Su + il naso diventa sul naso.",
+              "Su + il naso becomes sul naso."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "entra",
+              "entri",
+              "entrano"
+            ],
+            "answer": "entrano",
+            "why": [
+              "I due amici sono il soggetto plurale di entrano.",
+              "The two friends are the plural subject of entrano."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "options": [
+              "le",
+              "la",
+              "lo"
+            ],
+            "answer": "la",
+            "why": [
+              "Sedia è femminile singolare.",
+              "Sedia is feminine singular and takes la."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "apre",
+              "aprono",
+              "aprite"
+            ],
+            "answer": "apre",
+            "why": [
+              "Elena è la terza persona singolare. Il verbo è aprire.",
+              "Elena takes the third person singular of aprire, which is apre."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "My brother works in London.",
+            "answers": [
+              "Mio fratello lavora a Londra",
+              "A Londra lavora mio fratello",
+              "Mio fratello a Londra lavora"
+            ],
+            "why": [
+              "Con il nome della città si usa a. Davanti a mio fratello di solito manca l’articolo.",
+              "Use a before the city. Mio fratello normally takes no article."
+            ]
+          },
+          {
+            "grammar": "indirect",
+            "prompt": "He sends me a message every Sunday.",
+            "answers": [
+              "Mi manda un messaggio ogni domenica",
+              "Ogni domenica mi manda un messaggio",
+              "Mi invia un messaggio ogni domenica",
+              "Ogni domenica mi invia un messaggio",
+              "Lui mi manda un messaggio ogni domenica",
+              "Ogni domenica lui mi manda un messaggio",
+              "Tutte le domeniche mi manda un messaggio",
+              "Mi manda un messaggio tutte le domeniche"
+            ],
+            "why": [
+              "Mi significa a me e precede il verbo.",
+              "Mi means to me and comes before the verb."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "Elena ha una macchia sulla naso.",
+            "answers": [
+              "Elena ha una macchia sul naso"
+            ],
+            "why": [
+              "Naso è maschile. Si dice sul naso, come sul tavolo.",
+              "Naso is masculine. Use sul naso, just like sul tavolo."
+            ]
+          },
+          {
+            "grammar": "present",
+            "prompt": "Le pizze arriva finalmente.",
+            "answers": [
+              "Le pizze arrivano finalmente",
+              "Finalmente arrivano le pizze",
+              "Le pizze finalmente arrivano",
+              "Finalmente le pizze arrivano"
+            ],
+            "why": [
+              "Il soggetto le pizze richiede arrivano.",
+              "The plural subject le pizze takes arrivano."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "Per chi è la pizza a forma di cuore?",
+            "options": [
+              "Per Oliver.",
+              "Per la signora dietro Oliver.",
+              "Per Elena."
+            ],
+            "answer": "Per la signora dietro Oliver.",
+            "why": [
+              "Il cameriere dice «per la signora». Per indica chi riceve la pizza.",
+              "The waiter says “per la signora”. Per identifies who gets the pizza."
+            ]
+          },
+          {
+            "grammar": "adverbs",
+            "prompt": "Da quanto tempo Elena non manda registrazioni a suo fratello?",
+            "options": [
+              "Da circa tre settimane.",
+              "Da ieri sera.",
+              "Da questa mattina."
+            ],
+            "answer": "Da circa tre settimane.",
+            "why": [
+              "«Da tre settimane, niente» significa che da allora Elena non manda registrazioni.",
+              "“Da tre settimane, niente” means she has sent no recordings for three weeks."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-3-4",
+    "story": 0,
+    "chapter": 3,
+    "part": 4,
+    "chapterEnd": true,
+    "title": "Il rumore di casa",
+    "text": "«Tre settimane fa ho mandato a mio fratello il rumore del mare», racconta Elena. «Era il suo compleanno. Sono andata sulla spiaggia alle sei del mattino, prima della scuola. Sai che cosa mi ha risposto?»\n\n«No.»\n\n«“Bello. Sembra il bagno dell’albergo quando si rompe la doccia.”»\n\nOliver cerca di restare serio. «E tu?»\n\n«Gli ho detto di andare in bagno per il prossimo compleanno.»\n\nFuori dalla pizzeria l’aria è fresca. I due amici camminano piano. Elena spinge la bicicletta e Oliver tiene la scatola con l’ultima fetta di pizza. A un incrocio Elena si ferma di colpo.\n\n«Aspetta. Lo senti?»\n\nDa un balcone una donna chiama: «Gennà! È pronto!» Tre piani più sotto, un uomo si alza da una panchina e chiude il giornale.\n\n«Anche mia madre ci chiamava così», dice Elena. «A volte mio fratello era già a tavola e lei lo chiamava ancora dal balcone.»\n\n«Questo è un bel minuto per Londra.»\n\n«Sì, ma è finito.»\n\nOliver guarda la scatola. «Come si chiama tuo fratello?»\n\nPoco dopo, sul balcone della pensione, Elena accende il microfono. Oliver apre la scatola e fa un bel respiro.\n\n«Davide! È pronto!»\n\nAlle undici e mezzo arriva la risposta da Londra. Elena la manda a Oliver.\n\n«Arrivo, mamma! Sul serio, Elena. Ho il primo volo domani mattina. Ci vediamo al mercato? Non dire niente a papà!»",
+    "words": [
+      [
+        "doccia",
+        "shower"
+      ],
+      [
+        "fetta",
+        "slice"
+      ],
+      [
+        "incrocio",
+        "crossroads"
+      ],
+      [
+        "di colpo",
+        "suddenly"
+      ],
+      [
+        "panchina",
+        "bench"
+      ],
+      [
+        "è pronto!",
+        "dinner’s ready!"
+      ],
+      [
+        "banco",
+        "market stall"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Elena {0} la bicicletta. Una donna chiama {1} balcone. Un uomo si {2} e chiude il giornale. Più tardi i due amici mandano un messaggio {3} Davide.",
+        "items": [
+          {
+            "grammar": "present",
+            "options": [
+              "spingono",
+              "spingete",
+              "spinge"
+            ],
+            "answer": "spinge",
+            "why": [
+              "Elena richiede la forma singolare spinge.",
+              "Elena takes the singular form spinge."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "dai",
+              "dal",
+              "dalla"
+            ],
+            "answer": "dal",
+            "why": [
+              "La voce viene dal balcone. Da + il forma dal.",
+              "The voice comes from the balcony. Da + il gives dal."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "alza",
+              "alzano",
+              "alzate"
+            ],
+            "answer": "alza",
+            "why": [
+              "Con un uomo si dice si alza. Il verbo è alzarsi.",
+              "For one man use si alza, from alzarsi."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "in",
+              "sul",
+              "a"
+            ],
+            "answer": "a",
+            "why": [
+              "Davide è la persona che riceve il messaggio. Si usa a.",
+              "Davide receives the message. Use a before his name."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "past",
+            "prompt": "Elena went to the beach.",
+            "answers": [
+              "Elena è andata in spiaggia",
+              "Elena è andata sulla spiaggia",
+              "Elena è andata alla spiaggia",
+              "Elena è andata al mare"
+            ],
+            "why": [
+              "Andare vuole essere. Con Elena il participio è andata.",
+              "Andare takes essere. With Elena, use the participle andata."
+            ]
+          },
+          {
+            "grammar": "expressions",
+            "prompt": "See you at the market tomorrow!",
+            "answers": [
+              "Ci vediamo domani al mercato",
+              "Ci vediamo al mercato domani",
+              "Domani ci vediamo al mercato",
+              "A domani al mercato",
+              "A domani, al mercato",
+              "Ci vediamo domani, al mercato"
+            ],
+            "why": [
+              "Ci vediamo è una formula per salutarsi e fissare un incontro.",
+              "Ci vediamo is a way to say goodbye and arrange to meet."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "adjectives",
+            "prompt": "L’aria è fresco.",
+            "answers": [
+              "L’aria è fresca"
+            ],
+            "why": [
+              "Aria è femminile anche se l’articolo perde la vocale.",
+              "Aria is feminine even though the article drops its vowel."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "Elena ha andata sulla spiaggia.",
+            "answers": [
+              "Elena è andata sulla spiaggia",
+              "Elena è andata in spiaggia",
+              "Elena è andata alla spiaggia"
+            ],
+            "why": [
+              "Per il passato prossimo di andare serve essere.",
+              "Use essere for the passato prossimo of andare."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "imperfect",
+            "prompt": "Che cosa faceva a volte la madre di Elena?",
+            "options": [
+              "Chiamava Davide quando era già a tavola.",
+              "Portava la pizza al mercato.",
+              "Leggeva il giornale sulla panchina."
+            ],
+            "answer": "Chiamava Davide quando era già a tavola.",
+            "why": [
+              "Chiamava descrive un gesto che si ripeteva anche quando Davide era già in casa.",
+              "Chiamava describes a repeated action, even when Davide was already home."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "prompt": "Dove propone di incontrarsi Davide?",
+            "options": [
+              "Davanti alla scuola.",
+              "Sulla spiaggia.",
+              "Al mercato."
+            ],
+            "answer": "Al mercato.",
+            "why": [
+              "Davide chiede «Ci vediamo al mercato?». Al unisce a e il.",
+              "Davide asks to meet at the market. Al combines a and il."
             ]
           }
         ]
