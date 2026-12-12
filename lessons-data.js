@@ -1,4 +1,4 @@
-/* Contenuti originali pilota, separati dal motore. */
+/* Contenuti originali: Un australiano in Italia, capitolo 1. */
 const italianUnits=[
   {
     "id": "australia-1-1",
@@ -340,6 +340,371 @@ const italianUnits=[
             "why": [
               "Oliver ricorda una fotografia vista a Sydney.",
               "Oliver remembers a photo he saw in Sydney."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-1-3",
+    "story": 0,
+    "chapter": 1,
+    "part": 3,
+    "title": "Due fotografie, una domanda",
+    "text": "Oliver trova sul telefono una foto del salotto di sua nonna. La fotografia della casa è piccola, ma si vede bene la porta verde. Il barista prende un paio di occhiali da una tasca e guarda lo schermo. Poi torna vicino alla parete e osserva la sua foto. «È la stessa casa», dice Elena. «Ma non è la stessa fotografia. Guarda le persone.»\n\nNella foto del bar c'è un uomo con un cappello. Nella foto di Sydney ci sono due giovani donne. Una tiene in mano un mazzo di fiori, l'altra ha una borsa bianca. Oliver riconosce subito la donna con i fiori: è sua nonna Rosa. Il barista si chiama Antonio. Conosce bene quella casa perché da bambino passava spesso le vacanze lì con suo padre. Oggi vive a Napoli e torna in quel paese solo poche volte all'anno.\n\n«Come si chiama il paese?» chiede Oliver. Antonio sorride. «Sant'Agata, sulle colline sopra Sorrento. La casa è vicino a una piccola chiesa.» Oliver scrive il nome nel quaderno. Finalmente ha un posto preciso da cercare. Antonio prende una matita e disegna una piccola strada su un foglio. Poi indica l'uomo nella sua fotografia. «Questo è mio padre, Michele. Forse conosce tua nonna.»\n\nOliver vuole sapere di più, ma entrano cinque clienti e Antonio deve tornare al lavoro. Prima di andare via, Oliver gli lascia il suo numero di telefono. Elena lo aspetta fuori, vicino alla bicicletta. «Allora, domani vai davvero a Sorrento?» Oliver guarda il foglio e risponde: «Sì. Adesso ho un buon motivo.»",
+    "words": [
+      [
+        "tasca",
+        "pocket"
+      ],
+      [
+        "schermo",
+        "screen"
+      ],
+      [
+        "mazzo di fiori",
+        "bunch of flowers"
+      ],
+      [
+        "collina",
+        "hill"
+      ],
+      [
+        "matita",
+        "pencil"
+      ],
+      [
+        "foglio",
+        "sheet of paper"
+      ],
+      [
+        "motivo",
+        "reason"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Antonio {0} lo schermo del telefono. Oliver e Elena {1} le due fotografie. Il barista {2} una strada su un foglio. Prima di uscire, i due amici {3} Antonio.",
+        "items": [
+          {
+            "options": [
+              "guardo",
+              "guardano",
+              "guarda"
+            ],
+            "answer": "guarda",
+            "why": [
+              "Antonio è la terza persona singolare.",
+              "Antonio is third-person singular."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "osservano",
+              "osserva",
+              "osserviamo"
+            ],
+            "answer": "osservano",
+            "why": [
+              "Oliver e Elena formano un soggetto plurale.",
+              "Oliver and Elena form a plural subject."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "disegni",
+              "disegna",
+              "disegnano"
+            ],
+            "answer": "disegna",
+            "why": [
+              "Il barista è singolare.",
+              "The bartender is singular."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "saluta",
+              "saluti",
+              "salutano"
+            ],
+            "answer": "salutano",
+            "why": [
+              "I due amici richiede il plurale.",
+              "I due amici takes the plural form."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "prompt": "Oliver writes the name in his notebook.",
+            "answers": [
+              "Oliver scrive il nome nel suo quaderno",
+              "Oliver scrive il nome sul suo quaderno",
+              "Oliver scrive il nome nel quaderno",
+              "Oliver scrive il nome sul quaderno"
+            ],
+            "why": [
+              "Scrive è il presente di scrivere alla terza persona singolare.",
+              "Scrive is the third-person singular present of scrivere."
+            ],
+            "grammar": "present"
+          },
+          {
+            "prompt": "Antonio knows the house well.",
+            "answers": [
+              "Antonio conosce bene la casa",
+              "Antonio conosce bene quella casa"
+            ],
+            "why": [
+              "Conoscere diventa conosce con il soggetto Antonio.",
+              "Conoscere becomes conosce with the subject Antonio."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "prompt": "Oliver e Elena guarda le fotografie.",
+            "answers": [
+              "Oliver e Elena guardano le fotografie",
+              "Oliver ed Elena guardano le fotografie"
+            ],
+            "why": [
+              "Due persone richiedono guardano.",
+              "Two people require guardano."
+            ],
+            "grammar": "present"
+          },
+          {
+            "prompt": "Antonio vivono a Napoli.",
+            "answers": [
+              "Antonio vive a Napoli"
+            ],
+            "why": [
+              "Vive è la forma singolare di vivere.",
+              "Vive is the singular form of vivere."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "prompt": "Chi è la donna con i fiori?",
+            "options": [
+              "La madre di Antonio.",
+              "La nonna di Oliver.",
+              "Elena."
+            ],
+            "answer": "La nonna di Oliver.",
+            "why": [
+              "Oliver riconosce sua nonna Rosa.",
+              "Oliver recognises his grandmother Rosa."
+            ]
+          },
+          {
+            "prompt": "Che cosa disegna Antonio?",
+            "options": [
+              "Una strada per trovare la casa.",
+              "La porta della stazione.",
+              "Un ritratto di Rosa."
+            ],
+            "answer": "Una strada per trovare la casa.",
+            "why": [
+              "Antonio disegna una strada su un foglio per aiutare Oliver.",
+              "Antonio draws a street on paper to help Oliver."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-1-4",
+    "story": 0,
+    "chapter": 1,
+    "part": 4,
+    "chapterEnd": true,
+    "title": "La busta dietro il vetro",
+    "text": "Fuori dal bar, Elena guarda l'orologio. Deve andare al lavoro: è insegnante in una scuola di lingue. Oliver la ringrazia per l'aiuto e le chiede un consiglio per trovare un albergo. Elena conosce una piccola pensione vicino al centro. Telefona alla proprietaria, la signora Teresa, e scopre che c'è una camera libera. Oliver è contento. Per oggi non deve più pensare alla valigia e al biglietto.\n\nPrima di salutarsi, i due si scambiano i numeri di telefono. «Se hai bisogno di qualcosa, scrivimi», dice Elena. Oliver prova a rispondere in italiano: «Grazie per essere così gentile. E scusa per il mio italiano!» Elena scuote la testa. «Non devi chiedere scusa. Devi parlare!» Poi sale sulla bicicletta e parte.\n\nOliver torna al bar per prendere il suo zaino, che ha lasciato sotto il tavolo. Antonio è solo. Sta pulendo il banco quando vede Oliver e gli fa un segno con la mano. «Aspetta un momento.» Prende la fotografia dalla parete e apre la cornice. Dietro la foto c'è una piccola busta ingiallita. Antonio spiega che suo padre conservava molte fotografie in questo modo. Alcune hanno un nome o una data sul retro. Nella busta trova un foglio piegato.\n\nOliver legge due parole: Rosa e Australia. Sotto c'è una data, scritta a mano: 18 settembre 1968. Antonio non sa spiegare perché quel foglio è lì. Gli permette di fotografarlo, ma rimette subito la busta nella cornice. «Domani chiamo mia sorella», promette. Oliver esce dal bar con una nuova domanda. Perché il nome di sua nonna si trova dietro quella fotografia?",
+    "words": [
+      [
+        "pensione",
+        "guesthouse"
+      ],
+      [
+        "proprietaria",
+        "owner"
+      ],
+      [
+        "scambiarsi",
+        "to exchange"
+      ],
+      [
+        "scuotere la testa",
+        "to shake one's head"
+      ],
+      [
+        "cornice",
+        "picture frame"
+      ],
+      [
+        "busta",
+        "envelope"
+      ],
+      [
+        "piegato",
+        "folded"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Elena {0} una pensione vicino al centro. Oliver {1} contento perché c'è una camera libera. Antonio {2} la cornice e dentro {3} un foglio.",
+        "items": [
+          {
+            "options": [
+              "conoscono",
+              "conosce",
+              "conosci"
+            ],
+            "answer": "conosce",
+            "why": [
+              "Elena richiede la forma conosce.",
+              "Elena takes the form conosce."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "sono",
+              "sei",
+              "è"
+            ],
+            "answer": "è",
+            "why": [
+              "È è la terza persona singolare del verbo essere.",
+              "È is the third-person singular form of essere."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "apre",
+              "apri",
+              "aprono"
+            ],
+            "answer": "apre",
+            "why": [
+              "Antonio è il soggetto singolare.",
+              "Antonio is the singular subject."
+            ],
+            "grammar": "present"
+          },
+          {
+            "options": [
+              "trovano",
+              "trova",
+              "trovi"
+            ],
+            "answer": "trova",
+            "why": [
+              "Il soggetto rimane Antonio.",
+              "The subject remains Antonio."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "prompt": "Elena calls the owner.",
+            "answers": [
+              "Elena telefona alla proprietaria",
+              "Elena chiama la proprietaria"
+            ],
+            "why": [
+              "Telefonare richiede a; chiamare regge direttamente la persona.",
+              "Telefonare takes a; chiamare takes a direct object."
+            ],
+            "grammar": "present"
+          },
+          {
+            "prompt": "Oliver reads two words.",
+            "answers": [
+              "Oliver legge due parole"
+            ],
+            "why": [
+              "Legge è la terza persona singolare di leggere.",
+              "Legge is the third-person singular of leggere."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "prompt": "Elena devono andare al lavoro.",
+            "answers": [
+              "Elena deve andare al lavoro"
+            ],
+            "why": [
+              "Deve concorda con Elena.",
+              "Deve agrees with Elena."
+            ],
+            "grammar": "present"
+          },
+          {
+            "prompt": "Antonio aprono la cornice.",
+            "answers": [
+              "Antonio apre la cornice"
+            ],
+            "why": [
+              "Aprono è plurale; il soggetto richiede apre.",
+              "Aprono is plural; the subject requires apre."
+            ],
+            "grammar": "present"
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "prompt": "Perché Oliver torna al bar?",
+            "options": [
+              "Per ordinare un altro caffè.",
+              "Per prendere il suo zaino.",
+              "Per comprare una fotografia."
+            ],
+            "answer": "Per prendere il suo zaino.",
+            "why": [
+              "Ha lasciato lo zaino sotto il tavolo.",
+              "He left his backpack under the table."
+            ]
+          },
+          {
+            "prompt": "Che cosa trova Antonio dietro la fotografia?",
+            "options": [
+              "Un biglietto per Sydney.",
+              "Una chiave verde.",
+              "Una busta con un foglio."
+            ],
+            "answer": "Una busta con un foglio.",
+            "why": [
+              "La busta contiene un foglio piegato con due parole e una data.",
+              "The envelope contains a folded sheet with two words and a date."
             ]
           }
         ]
