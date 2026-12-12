@@ -174,3 +174,6 @@ Utente conferma funzionamento v0.5 e richiede −/+ per navigare tra pagine, non
 
 ### v0.6.1 — accesso al pilota
 Utente segnala difficoltà ad avviare le lezioni. Aggiunto selettore livello nella Home e accesso diretto alla lezione A2 anche quando non esiste una lezione disponibile nel livello selezionato. Aggiornati app.js, study.js e index.html (cache). Causa esatta del problema non ancora confermata; collaudo online necessario. Quality Library invariata.
+
+### v0.6.2–0.6.3 — letture pilota
+Dopo il completamento della pubblicazione GitHub Pages l'utente conferma apertura del paragrafo e accesso agli esercizi. v0.6.3: su richiesta, estese le due letture A2 a 237 e 267 parole, suddivise visivamente in tre paragrafi ciascuna; aggiunte parole utili al glossario. Conservati identificativi, risposte ed esercizi esistenti, così da non invalidare i progressi. Lunghezza indicativa proposta, da confermare nel collaudo; non ancora definita per gli altri livelli. Sintassi verificata, pubblicazione da confermare. Nessuna modifica alla biblioteca o a Quality Library. Punto di ripristino precedente: b803c0218457083a50acd685b46995eae86883aa.
