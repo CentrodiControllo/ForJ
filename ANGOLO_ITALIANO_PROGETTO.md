@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.2 — 12 dicembre 2026 — Prima struttura grafica
+Versione 0.10 — 12 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -47,7 +47,7 @@ La lezione parte da un paragrafo della storia scelta, seguito da tutti e quattro
 Esclusi gli esercizi di ascolto. Pronuncia delle singole parole eventualmente valutabile in futuro, non requisito. Correzioni con spiegazioni bilingui e link alla scheda grammaticale; consultazione senza perdere risposte. Per traduzione libera, una correzione senza IA non può riconoscere ogni variante valida: prevedere risposte alternative e una modalità di autocontrollo da definire, evitando di classificare automaticamente come errore ogni risposta non prevista.
 
 ## 5. Storie originali
-Due storie per livello, otto totali. Trame coinvolgenti, personaggi ricorrenti, dialoghi, sviluppo narrativo e colpi di scena. Non semplici testi scolastici. Titoli e sinossi seguenti sono proposte da finalizzare.
+Due storie per livello, otto totali. Trame coinvolgenti, personaggi ricorrenti, dialoghi, sviluppo narrativo e colpi di scena. Non semplici testi scolastici. Titoli confermati, sinossi da finalizzare.
 
 | Livello | Titolo | Genere e premessa |
 |---|---|---|
@@ -63,10 +63,10 @@ Due storie per livello, otto totali. Trame coinvolgenti, personaggi ricorrenti, 
 Dimensionamento indicativo, non impegno definitivo:
 | Livello | Capitoli per storia | Unità per capitolo | Parole per unità | Lezioni per livello (2 storie) |
 |---|---:|---:|---:|---:|
-| A2 | 20 | 4 | 80–120 | 160 |
-| B1 | 20 | 4 | 100–150 | 160 |
-| B2 | 25 | 4 | 150–200 | 200 |
-| C1 | 25 | 4 | 180–250 | 200 |
+| A2 | 20 | 4 | 200–250 | 160 |
+| B1 | 20 | 4 | 250–300 | 160 |
+| B2 | 25 | 4 | 300–350 | 200 |
+| C1 | 25 | 4 | 350–400 | 200 |
 
 Totale orientativo: 180 capitoli, 720 lezioni, 2.880 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
 
@@ -119,12 +119,12 @@ QL è la base da esaminare: struttura file, navigazione, CSS, lettore, appunti, 
 ### Da fare — ordine proposto
 - [x] Analisi preliminare QL in sola lettura; analisi approfondita dei componenti da integrare ancora da fare.
 - [ ] Concordare architettura, hosting, autenticazione, sincronizzazione, storage e costi.
-- [ ] Creare copia di sicurezza e progetto indipendente, senza dati di QL.
+- [x] Creare copia di sicurezza e progetto indipendente, senza dati di QL.
 - [x] Prima struttura grafica, Home, navigazione e interfaccia bilingue (prototipo).
 - [ ] Definire schema dei contenuti e programma didattico A2–C1.
-- [ ] Realizzare una unità pilota completa con quattro esercizi e scheda grammaticale.
+- [x] Realizzare una unità pilota completa con quattro esercizi e scheda grammaticale.
 - [ ] Collaudare modalità lettura/studio, salvataggi, correzioni e durata indicativa.
-- [ ] Implementare biblioteca, lettore, appunti, vocabolario, flashcard, ripasso e progressi.
+- [x] Implementare biblioteca, lettore, appunti, vocabolario, flashcard, ripasso e progressi.
 - [ ] Scrivere, revisionare e integrare gli otto romanzi e i relativi contenuti.
 - [ ] Verificare accessibilità, IT/EN, layout PC/mobile, tema scuro, sicurezza e ripristino dati.
 - [ ] Finalizzare logo, account J, pubblicazione e installazione se prevista.
@@ -143,7 +143,7 @@ J potrà selezionare lingua e livello, scegliere una storia, leggere liberamente
 
 | 12/12/2026 | 0.2 | Prototipo indipendente: index.html, style.css, app.js, icon.svg. CSS e JS nuovi, ispirati alla grafica QL; nessuna modifica a QL. | Sintassi JS verificata con Node; interfaccia testata in Chromium con risorse incorporate. Navigazione, IT/EN, tema, livello, salvataggio parola in memoria e filtro storie; nessuno scorrimento orizzontale a 360, 768, 1366 px. |
 
-Ultima versione: 0.2, prototipo grafico. Cartella locale creata dall'utente: Desktop\WebApp\Web App - AngoloItaliano. Repository indipendente previsto AngoloItaliano, non ancora creato. Nessun collegamento a Control Room, nessuna configurazione Firebase o Drive copiata. ZIP consegnato per estrazione manuale. Nessuna copia di sicurezza necessaria per la cartella nuova e vuota; verificare prima di sovrascrivere eventuali file.
+Stato storico: 0.2, prototipo grafico. Cartella locale creata dall'utente: Desktop\WebApp\Web App - AngoloItaliano. Repository indipendente previsto AngoloItaliano, non ancora creato. Nessun collegamento a Control Room, nessuna configurazione Firebase o Drive copiata. ZIP consegnato per estrazione manuale. Nessuna copia di sicurezza necessaria per la cartella nuova e vuota; verificare prima di sovrascrivere eventuali file.
 
 Il prototipo contiene dieci viste navigabili, impostazioni di lingua, tema, livello e testo, otto schede di romanzi senza testo, categorie grammaticali senza contenuti, sette parole dimostrative a rotazione, aggiunta/rimozione vocaboli e contatori iniziali a zero. Preferenze e parole usano localStorage con chiave dedicata angoloItaliano.v01, ma persistenza non verificata. Le funzioni di lettura/studio non disponibili sono indicate come in preparazione. Nessun account, sincronizzazione, lettore PDF, appunti, esercizi, flashcard o PWA implementato. I test di caricamento diretto tramite URL/file sono stati bloccati dalle restrizioni dell'ambiente; il test ha incorporato CSS e JS nel documento, non certifica l'apertura dei file sul PC dell'utente. Prossimo passo: estrarre il pacchetto nella cartella indipendente e verificare la Home in Edge. Dopo conferma, integrare biblioteca e lettore.
 
@@ -183,3 +183,8 @@ Aggiunti grammar-data.js e grammar.js; aggiornati app.js, study.js, style.css, i
 
 ### v0.8 — vocabolario personale e flashcard
 Nuovo vocab.js; aggiornati app.js, style.css, index.html. Conservati termini salvati da letture, biblioteca e parola del giorno. Aggiunta manuale, modifica schede, categoria, livello, esempio, nota, stato e rimozione con conferma; ricerca IT/EN e filtri stato, provenienza, categoria, livello. Per le parole del giorno termine e traduzione originali sono in sola lettura, metadati modificabili. Flashcard IT→EN o EN→IT, tutte le parole o solo da imparare/in ripasso, rivelazione soluzione, autovalutazione La conosco/Da ripassare, riepilogo. Precedenza alle parole in ripasso e poi alle meno recenti all'inizio di una sessione; nessuna scadenza, algoritmo a intervalli temporali non ancora implementato. Stato persistito nel localStorage già usato dall'app (vocabMeta); sessione flashcard corrente solo in memoria. Manuale utente: Vocabolario → Aggiungi parola/Modifica scheda; Flashcard → direzione e insieme parole → Inizia → Mostra risposta → autovalutazione. Verifiche: sintassi di tutti i JS applicativi interessati e simulazione DOM/eventi per aggiunta, flashcard, rivelazione, valutazione, riepilogo, stato persistito riuscite; browser reale, riapertura, filtri e regressioni da collaudare. Punto di ripristino v0.7.1: 0610bb13a2e22a6843d1fe028de45bce251ad24f. Quality Library invariata. Backup/sincronizzazione ancora mancanti.
+
+### 12/12/2026 — v0.9 e v0.10, ricostruite dalla cronologia
+- v0.9 (2fec4d2). In Ripasso si possono filtrare e riprovare singole risposte. Progressi mostra lezioni per livello, letture, parole ed errori. Le modifiche interessano study.js, app.js, style.css e index.html.
+- v0.10 (adeb848). lessons-data.js contiene le quattro unità del capitolo 1 di *Un australiano in Italia*. study.js accetta riferimenti grammaticali per singola domanda. app.js e index.html aggiornano disponibilità e versioni delle risorse. Un capitolo conta come letto quando tutte le sue unità risultano lette e l'ultima ha chapterEnd. Le lezioni hanno progressi separati.
+- Riscontro sul codice e sulla cronologia. Il collaudo generale nel browser resta aperto. Account, servizi cloud e sincronizzazione richiedono una discussione prima dello sviluppo. Backup dei dati personali, ripristino e PWA ancora da realizzare.
