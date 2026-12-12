@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.13 — 12 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.14 — 12 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -47,11 +47,11 @@ La lezione parte da un paragrafo della storia scelta, seguito da tutti e quattro
 Esclusi gli esercizi di ascolto. Pronuncia delle singole parole eventualmente valutabile in futuro, non requisito. Correzioni con spiegazioni bilingui e link alla scheda grammaticale; consultazione senza perdere risposte. Per traduzione libera, una correzione senza IA non può riconoscere ogni variante valida: prevedere risposte alternative e una modalità di autocontrollo da definire, evitando di classificare automaticamente come errore ogni risposta non prevista.
 
 ## 5. Storie originali
-Un romanzo per livello, quattro in totale. Trame coinvolgenti, personaggi ricorrenti, dialoghi, sviluppo narrativo e colpi di scena. Non semplici testi scolastici. Titoli confermati, sinossi da finalizzare.
+Un romanzo per livello, quattro in totale. Trame coinvolgenti, personaggi ricorrenti, dialoghi, sviluppo narrativo e colpi di scena. Non semplici testi scolastici. Titoli confermati. Per il romanzo A2 è disponibile una prima sinossi qui sotto.
 
 | Livello | Titolo | Genere e premessa |
 |---|---|---|
-| A2 | Un australiano in Italia | Viaggio e commedia; amicizie e situazioni quotidiane |
+| A2 | Un australiano in Italia | A Napoli, Oliver riconosce in una fotografia la casa della nonna Rosa. Una scarpa spaiata, una torta di pere e una lezione registrata nel 1968 lo aiutano a scoprire perché in famiglia si parlavano due lingue. |
 | B1 | Il mistero di Napoli | Giallo; un ritrovamento in un appartamento nasconde un segreto |
 | B2 | Le lettere mai spedite | Sentimentale; lettere e segreti familiari |
 | C1 | L'ombra del passato | Thriller storico; un restauratore scopre un dettaglio nascosto |
@@ -66,7 +66,7 @@ Dimensionamento indicativo, non impegno definitivo:
 
 Totale orientativo: 90 capitoli, 360 lezioni, 1.440 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
 
-Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; nessuna storia è ancora scritta o validata integralmente.
+Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; il romanzo A2 è completo nella v0.14. Per gli altri livelli restano da realizzare i tre romanzi e i relativi esercizi.
 
 ## 6. Biblioteca personale
 L'utente può aggiungere libri PDF e altri materiali compatibili, che ha diritto di utilizzare. Lettore con pagine, zoom, schermo intero, segnalibro automatico. Layout indicativo 70% lettore e 30% appunti su PC, pannello apribile/chiudibile su telefono. Chat appunti cronologica, non IA, associata al libro e possibilmente alla pagina; possibilità di trasferire parole al vocabolario. Verificare formati, gestione file, limiti di spazio, sincronizzazione e recupero dei documenti. Non incorporare materiale protetto senza autorizzazione.
@@ -190,7 +190,7 @@ Nuovo vocab.js; aggiornati app.js, style.css, index.html. Conservati termini sal
 - In Storie → Un australiano in Italia → Leggi soltanto, usare Successivo dopo il quarto paragrafo. Se le prime quattro lezioni sono complete, selezionare A2 e aprire Lezione quotidiana. In Esercizi si può selezionare direttamente «Una fotografia misteriosa · Una camera per due».
 - Verifiche locali superate con Node e Chrome headless, su dati di prova. Sintassi di tutti gli script, confronto integrale delle prime quattro unità con Git, lettura dal termine del capitolo 1, conteggio separato dei due capitoli e delle otto lezioni, completamento delle nuove lezioni alternando IT/EN. Due percorsi con risposte accettate ed errate, comparsa dei collegamenti e verifica degli identificativi delle schede. Edge senza esito verificabile. Restano da collaudare riapertura, navigazione di ritorno dal manuale, dispositivi mobili e regressioni generali.
 - Ripristino del codice precedente tramite cronologia Git (2f932f8). Nessuna modifica a CSS, archivi o chiavi di salvataggio. Git non conserva i dati personali del browser.
-- Piano A2, 12 unità su 80. Indice approvato di *Un australiano in Italia* (obiettivo circa 20.000 parole narrative).
+- Piano A2, 80 unità su 80. Indice approvato di *Un australiano in Italia* (obiettivo circa 20.000 parole narrative).
 
 1. Un arrivo inaspettato
 2. Una fotografia misteriosa
@@ -222,3 +222,15 @@ Verifiche superate in Chrome con dati temporanei. Quattro schede complessive e u
 - Se le prime otto lezioni sono complete, aprire Lezione quotidiana in A2. Per leggere senza modificare i progressi di studio usare Storie → Leggi soltanto. Per scegliere subito la nuova unità aprire Esercizi → Completa il testo → Una notte a Napoli · Tre anni e un mese.
 - Verificati sintassi JS, integrità delle otto unità precedenti e opzioni di risposta. Corretta una soluzione non allineata alla domanda sulla durata. Test locali in Chrome con dati temporanei, filtri IT/EN, passaggio da 2 a 3 capitoli letti e da 8 a 12 lezioni, risposte valide, errori e comparsa dei link grammaticali. Collaudo generale su altri dispositivi ancora aperto. Versione precedente 9844611.
 - Prossimo capitolo previsto «Il mercato del mattino». La data sul foglio resta da collegare alle fotografie.
+
+### 12/12/2026 — v0.14 · Un australiano in Italia completo
+
+**Contenuti.** In lessons-data.js sono disponibili i 20 capitoli dell’indice approvato. Le 80 unità contengono 18.838 parole narrative (conteggio per spazi, esclusi i titoli), 492 voci di glossario contando le ricorrenze, 320 blocchi e 800 risposte richieste. I capitoli 4–20 aggiungono 68 letture di 200–250 parole, ciascuna con sei voci IT/EN, quattro completamenti, due traduzioni con varianti, due frasi da correggere e due domande di comprensione. Per ogni nuova domanda sono presenti spiegazioni IT/EN e il riferimento alla grammatica. Le prime dodici unità sono rimaste identiche alla v0.13.
+
+**Uso.** Selezionare A2. Aprire Storie → Un australiano in Italia → Leggi soltanto per la lettura libera. L’Indice del romanzo consente di scegliere capitolo e unità. Saltare nell’indice cambia il segnalibro senza segnare come lette le unità saltate. Usare Successivo per registrare una lettura e Segna come letto nell’ultima unità. Lo stesso indice è disponibile nella lettura iniziale di una lezione e in Esercizi dopo la scelta dell’attività. Le risposte libere sono confrontate con varianti prestabilite e resta disponibile l’autovalutazione.
+
+**Modifiche tecniche.** study.js gestisce l’indice bilingue e la Home a percorso A2 completato. app.js aggiorna l’avviso di disponibilità e index.html le versioni degli script. Nessuna modifica alle chiavi di salvataggio, alla biblioteca, al CSS o agli archivi personali. Punto di ripristino aa0223a. La cronologia conserva l’applicazione, non i dati personali.
+
+**Verifiche.** Eseguire `node --test tests/romanzo-a2.test.cjs` per ricontrollare indice, ordine e identificativi, conteggi, opzioni e risposte, spiegazioni e collegamenti. Superati 81 test e il confronto con le prime 12 unità del commit precedente. Chrome locale con profili temporanei ha completato il percorso da zero e quello dal capitolo 3, con lettura separata, salto nell’indice, esercizi, cambio lingua e conteggio finale. Verificata anche la comparsa dei collegamenti in caso di errore nelle nuove lezioni e la larghezza dell’indice in un riquadro di 360 px.
+
+**Lavoro residuo.** Restano la prova con un lettore A2 reale e la verifica editoriale indipendente, il collaudo generale su dispositivi fisici e browser diversi, le copertine definitive, l’ampliamento del manuale e i tre romanzi B1–C1. Account, cloud e sincronizzazione restano da discutere. Il sito non offre ancora il ripristino dei dati personali.
