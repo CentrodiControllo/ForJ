@@ -21,6 +21,10 @@ const grammarTopics=[
       [
         "I ragazzi prendono un caffè.",
         "The boys have a coffee."
+      ],
+      [
+        "Ogni mattina dormiamo fino alle sette.",
+        "Every morning we sleep until seven."
       ]
     ],
     "error": "Oliver arrivano → Oliver arriva.",
@@ -54,6 +58,10 @@ const grammarTopics=[
       [
         "Elena è arrivata ieri.",
         "Elena arrived yesterday."
+      ],
+      [
+        "Siamo partiti presto stamattina.",
+        "We left early this morning."
       ]
     ],
     "error": "Elena ha arrivato → Elena è arrivata.",
@@ -87,6 +95,10 @@ const grammarTopics=[
       [
         "Pioveva quando siamo usciti.",
         "It was raining when we went out."
+      ],
+      [
+        "Mentre leggevo, qualcuno ha bussato alla porta.",
+        "While I was reading, someone knocked at the door."
       ]
     ],
     "error": "Da piccolo, ogni domenica ho andato al mare → andavo al mare.",
@@ -120,6 +132,10 @@ const grammarTopics=[
       [
         "È importante che loro arrivino in tempo.",
         "It is important that they arrive on time."
+      ],
+      [
+        "Dubito che Marco conosca la strada.",
+        "I doubt Marco knows the way."
       ]
     ],
     "error": "Spero che lui è pronto → Spero che lui sia pronto.",
@@ -153,6 +169,10 @@ const grammarTopics=[
       [
         "Avrei voluto aiutarti.",
         "I would have liked to help you."
+      ],
+      [
+        "Senza il tuo aiuto non ce l'avrei fatta.",
+        "Without your help, I would not have managed."
       ]
     ],
     "error": "Disse che arriverà il giorno dopo → Disse che sarebbe arrivato il giorno dopo (nel racconto al passato).",
@@ -186,6 +206,10 @@ const grammarTopics=[
       [
         "Domani parto.",
         "I leave tomorrow."
+      ],
+      [
+        "Elena arriva sempre in orario.",
+        "Elena always arrives on time."
       ]
     ],
     "error": "Le ragazze parlano lentamente, non lentamente pluralizzato.",
@@ -219,6 +243,10 @@ const grammarTopics=[
       [
         "Li aspetto.",
         "I am waiting for them."
+      ],
+      [
+        "Leggi questo giornale? Sì, lo leggo ogni mattina.",
+        "Do you read this newspaper? Yes, I read it every morning."
       ]
     ],
     "error": "Vedo le foto → Li vedo (errato) → Le vedo.",
@@ -252,6 +280,10 @@ const grammarTopics=[
       [
         "Gli mostro il biglietto.",
         "I show him the ticket."
+      ],
+      [
+        "Ci racconta una storia.",
+        "He or she tells us a story."
       ]
     ],
     "error": "Telefono a Elena → La telefono (errato) → Le telefono.",
@@ -285,6 +317,10 @@ const grammarTopics=[
       [
         "Gliela porto domani.",
         "I will bring it to him/her tomorrow."
+      ],
+      [
+        "Ti servono le chiavi? Te le porto subito.",
+        "Do you need the keys? I'll bring them to you right away."
       ]
     ],
     "error": "Mi lo dai? → Me lo dai?",
@@ -318,6 +354,10 @@ const grammarTopics=[
       [
         "Vado a Napoli, in Italia.",
         "I go to Naples, in Italy."
+      ],
+      [
+        "Le chiavi sono nello zaino.",
+        "The keys are in the backpack."
       ]
     ],
     "error": "Vicino a il mare → Vicino al mare.",
@@ -351,6 +391,10 @@ const grammarTopics=[
       [
         "Apro il quaderno.",
         "I open the notebook."
+      ],
+      [
+        "Ho comprato uno zaino e un'amaca.",
+        "I bought a backpack and a hammock."
       ]
     ],
     "error": "Una cappuccino → Un cappuccino.",
@@ -384,6 +428,10 @@ const grammarTopics=[
       [
         "Ho comprato delle mele.",
         "I bought some apples."
+      ],
+      [
+        "Ci sono degli studenti in biblioteca.",
+        "There are some students in the library."
       ]
     ],
     "error": "Vorrei della pane → Vorrei del pane.",
@@ -417,6 +465,10 @@ const grammarTopics=[
       [
         "Le pareti sono bianche.",
         "The walls are white."
+      ],
+      [
+        "Mi lavo le mani prima di mangiare.",
+        "I wash my hands before eating."
       ]
     ],
     "error": "Una pareti → Una parete.",
@@ -450,6 +502,10 @@ const grammarTopics=[
       [
         "Due valigie rosse.",
         "Two red suitcases."
+      ],
+      [
+        "Due libri interessanti.",
+        "Two interesting books."
       ]
     ],
     "error": "Le case bianco → Le case bianche.",
@@ -483,6 +539,10 @@ const grammarTopics=[
       [
         "È il libro più interessante.",
         "It is the most interesting book."
+      ],
+      [
+        "Questo caffè è buonissimo.",
+        "This coffee is really good."
       ]
     ],
     "error": "Più migliore → Migliore.",
@@ -516,6 +576,10 @@ const grammarTopics=[
       [
         "Anche se piove, andiamo.",
         "Even though it is raining, we are going."
+      ],
+      [
+        "Resto a casa perché sono malato.",
+        "I'm staying home because I'm ill."
       ]
     ],
     "error": "Sono stanco, perché esco (se si intende un contrasto) → Sono stanco, ma esco.",
@@ -549,6 +613,10 @@ const grammarTopics=[
       [
         "Elena compra il pane.",
         "Elena buys bread."
+      ],
+      [
+        "Domani non lavoro.",
+        "I'm not working tomorrow."
       ]
     ],
     "error": "Capisco non → Non capisco.",
@@ -582,6 +650,10 @@ const grammarTopics=[
       [
         "Se avessi dormito, ora sarei meno stanco.",
         "If I had slept, I would be less tired now."
+      ],
+      [
+        "Se mi avessi chiamato, ti avrei accompagnato.",
+        "If you had called me, I would have gone with you."
       ]
     ],
     "error": "Se avrei saputo → Se avessi saputo (nell'ipotetica irreale).",
@@ -615,6 +687,10 @@ const grammarTopics=[
       [
         "Non vedo l'ora di partire.",
         "I can't wait to leave."
+      ],
+      [
+        "Ho voglia di fare una passeggiata.",
+        "I feel like going for a walk."
       ]
     ],
     "error": "Mi cavo bene in italiano → Me la cavo bene in italiano.",
