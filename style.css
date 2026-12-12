@@ -40,6 +40,10 @@ body{isolation:isolate;background:var(--paper)}
 /* v0.9 progressi e ripasso */
 .progress-level,.review-tools{margin-bottom:16px}.progress-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}.progress-metric{text-align:center;padding:18px 12px}.progress-metric strong,.progress-number{font-size:2rem;color:var(--green);font-weight:700}.progress-metric p{margin:4px 0}.progress-row{margin:14px 0}.progress-row>div{display:flex;justify-content:space-between;gap:8px}.progress-row progress{width:100%;height:12px;accent-color:var(--green)}.review-tools .book-field{max-width:320px}.study-review .book-field{max-width:600px;margin-top:12px}
 
-/* Banner Home: richiamo discreto al tricolore, nell'angolo inferiore destro. */
-.hero{background:radial-gradient(ellipse 42% 85% at 105% 110%,#db5260b8 0%,#e8848390 25%,#fff9 48%,transparent 78%),linear-gradient(120deg,#00663eef 0%,#07854cf0 48%,#35b77cce 100%)}
-.dark .hero{background:radial-gradient(ellipse 42% 85% at 105% 110%,#c94b57a6 0%,#d87b7880 25%,#ffffff66 48%,transparent 78%),linear-gradient(120deg,#005c39,#087c48 60%,#239762)}
+/* Banner Home: vetro verde chiaro e accento tricolore diagonale. */
+.hero{background:radial-gradient(ellipse at 99% 105%,rgba(220,67,79,.78) 0%,rgba(239,126,133,.65) 12%,rgba(255,255,255,.82) 31%,rgba(255,255,255,.27) 46%,transparent 65%),linear-gradient(145deg,rgba(255,255,255,.28),transparent 40%),linear-gradient(115deg,rgba(102,203,152,.88),rgba(145,223,181,.86) 54%,rgba(189,240,211,.76));color:#06452e;box-shadow:inset 0 2px 3px #ffffffdf,inset 0 -2px 4px #ffffffa6,0 12px 26px #057a4228}
+.hero h3,.hero p,.hero .small,.hero .eyebrow{color:#06452e}
+.hero:after{background:linear-gradient(145deg,#ffffff36,#ffffff05);border-color:#ffffff9c;box-shadow:0 -25px #ffffff18,0 -49px #ffffff12,0 -72px #ffffff0d}
+.hero>*{position:relative;z-index:1}
+.dark .hero{background:radial-gradient(ellipse at 99% 105%,rgba(205,61,73,.8) 0%,rgba(219,109,115,.6) 12%,rgba(255,255,255,.36) 31%,transparent 59%),linear-gradient(120deg,#176747,#25875c 55%,#52ab80);color:#fff}
+.dark .hero h3,.dark .hero p,.dark .hero .small,.dark .hero .eyebrow{color:#fff}
