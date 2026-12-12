@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.10 — 12 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.11 — 12 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -188,3 +188,31 @@ Nuovo vocab.js; aggiornati app.js, style.css, index.html. Conservati termini sal
 - v0.9 (2fec4d2). In Ripasso si possono filtrare e riprovare singole risposte. Progressi mostra lezioni per livello, letture, parole ed errori. Le modifiche interessano study.js, app.js, style.css e index.html.
 - v0.10 (adeb848). lessons-data.js contiene le quattro unità del capitolo 1 di *Un australiano in Italia*. study.js accetta riferimenti grammaticali per singola domanda. app.js e index.html aggiornano disponibilità e versioni delle risorse. Un capitolo conta come letto quando tutte le sue unità risultano lette e l'ultima ha chapterEnd. Le lezioni hanno progressi separati.
 - Riscontro sul codice e sulla cronologia. Il collaudo generale nel browser resta aperto. Account, servizi cloud e sincronizzazione richiedono una discussione prima dello sviluppo. Backup dei dati personali, ripristino e PWA ancora da realizzare.
+
+### 12/12/2026 — v0.11 · Una fotografia misteriosa
+- In lessons-data.js aggiunte australia-2-1…4. Le quattro letture hanno 217, 204, 216 e 231 parole. Ogni unità contiene sette voci IT/EN, quattro spazi, due traduzioni, due correzioni e due domande di comprensione. Ogni risposta ha spiegazioni IT/EN e un riferimento al manuale, visibile in caso di errore. app.js aggiorna l’avviso bilingue e index.html le versioni delle due risorse modificate.
+- In Storie → Un australiano in Italia → Leggi soltanto, usare Successivo dopo il quarto paragrafo. Se le prime quattro lezioni sono complete, selezionare A2 e aprire Lezione quotidiana. In Esercizi si può selezionare direttamente «Una fotografia misteriosa · Una camera per due».
+- Verifiche locali superate con Node e Chrome headless, su dati di prova. Sintassi di tutti gli script, confronto integrale delle prime quattro unità con Git, lettura dal termine del capitolo 1, conteggio separato dei due capitoli e delle otto lezioni, completamento delle nuove lezioni alternando IT/EN. Due percorsi con risposte accettate ed errate, comparsa dei collegamenti e verifica degli identificativi delle schede. Edge senza esito verificabile. Restano da collaudare riapertura, navigazione di ritorno dal manuale, dispositivi mobili e regressioni generali.
+- Ripristino del codice precedente tramite cronologia Git (2f932f8). Nessuna modifica a CSS, archivi o chiavi di salvataggio. Git non conserva i dati personali del browser.
+- Piano A2, 8 unità su 80. Indice approvato di *Un australiano in Italia* (obiettivo circa 20.000 parole narrative).
+
+1. Un arrivo inaspettato
+2. Una fotografia misteriosa
+3. Una notte a Napoli
+4. Il mercato del mattino
+5. Finalmente a Sorrento
+6. La casa con la porta verde
+7. Una vicina curiosa
+8. Il pranzo della domenica
+9. Una telefonata in Australia
+10. Il diario della nonna
+11. Un giorno al mare
+12. Una lettera dimenticata
+13. La festa del paese
+14. Un incontro sorprendente
+15. Una ricetta di famiglia
+16. La promessa di Elena
+17. Il viaggio in montagna
+18. Finalmente la verità
+19. Una difficile partenza
+20. Arrivederci, Italia

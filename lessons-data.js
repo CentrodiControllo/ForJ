@@ -1,4 +1,4 @@
-/* Contenuti originali: Un australiano in Italia, capitolo 1. */
+/* Contenuti originali: Un australiano in Italia, capitoli 1 e 2. */
 const italianUnits=[
   {
     "id": "australia-1-1",
@@ -705,6 +705,761 @@ const italianUnits=[
             "why": [
               "La busta contiene un foglio piegato con due parole e una data.",
               "The envelope contains a folded sheet with two words and a date."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-2-1",
+    "story": 0,
+    "chapter": 2,
+    "part": 1,
+    "title": "Una fotografia misteriosa · Una camera per due",
+    "text": "«Una camera per due, vero?»\n\nOliver si gira. Dietro di lui ci sono solo la valigia e lo zaino.\n\n«Per uno, signora. La valigia dorme per terra.»\n\nTeresa ride. «Allora per la valigia è gratis.» Prende una chiave e lo accompagna al secondo piano della pensione. In camera ci sono due letti stretti, un armadio e un balcone. Oliver mette subito la valigia sul secondo letto.\n\n«Ah, adesso paga!» dice Teresa dalla porta.\n\nAppena resta solo, Oliver si toglie le scarpe. Vuole dormire un po’, ma prima manda a sua madre la foto del foglio di Antonio. A Sydney è già sera. La risposta arriva mentre lui cerca il caricabatterie.\n\n«Il 18 settembre? Aspetta. Ho una cosa per te.»\n\nPassano dieci minuti. Oliver apre la valigia per prendere una maglietta pulita. Dentro trova un sacchetto di plastica con tre paia di calze e un biglietto di sua madre. «Per i piedi freddi.» Ha trent’anni e sua madre mette ancora le calze nella sua valigia.\n\nIl telefono suona. Sullo schermo appare la fotografia del salotto di Rosa. Questa volta sua madre ha tolto la foto dalla cornice. Si vede anche una parte che prima era sotto il bordo di legno.\n\nAccanto alla donna con la borsa bianca c’è una sedia vuota. Sul sedile c’è una scarpa da uomo.",
+    "words": [
+      [
+        "per terra",
+        "on the floor"
+      ],
+      [
+        "stretti",
+        "narrow"
+      ],
+      [
+        "caricabatterie",
+        "charger"
+      ],
+      [
+        "maglietta",
+        "T-shirt"
+      ],
+      [
+        "calze",
+        "socks"
+      ],
+      [
+        "bordo",
+        "edge"
+      ],
+      [
+        "sedile",
+        "seat"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Nella camera {0} due letti. Oliver mette la valigia {1} secondo letto. Poi si toglie {2} scarpe e scrive {3} sua madre.",
+        "items": [
+          {
+            "grammar": "present",
+            "options": [
+              "c’è",
+              "sono stato",
+              "ci sono"
+            ],
+            "answer": "ci sono",
+            "why": [
+              "Due letti richiedono il plurale «ci sono».",
+              "Use plural “ci sono” for two beds."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "sui",
+              "sul",
+              "sulla"
+            ],
+            "answer": "sul",
+            "why": [
+              "Su + il forma «sul» davanti a «secondo letto».",
+              "Su + il gives “sul” before “secondo letto”."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "options": [
+              "le",
+              "gli",
+              "la"
+            ],
+            "answer": "le",
+            "why": [
+              "Scarpe è femminile plurale.",
+              "Scarpe is feminine plural."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "in",
+              "su",
+              "a"
+            ],
+            "answer": "a",
+            "why": [
+              "Si scrive a una persona.",
+              "Use scrivere a for the person receiving the message."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "present",
+            "prompt": "There are two beds in the room.",
+            "answers": [
+              "Nella camera ci sono due letti",
+              "In camera ci sono due letti",
+              "Ci sono due letti nella camera",
+              "Ci sono due letti in camera",
+              "Nella stanza ci sono due letti",
+              "Ci sono due letti nella stanza"
+            ],
+            "why": [
+              "Per indicare la presenza di più cose si usa «ci sono».",
+              "Use “ci sono” to say there are several things."
+            ]
+          },
+          {
+            "grammar": "direct",
+            "prompt": "Teresa takes a key.",
+            "answers": [
+              "Teresa prende una chiave",
+              "Teresa prende una chiave in mano"
+            ],
+            "why": [
+              "Una chiave è l’oggetto diretto. Si può sostituire con «la» in «Teresa la prende».",
+              "Una chiave is the direct object. You can replace it with “la” in “Teresa la prende”."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "adjectives",
+            "prompt": "I letti sono strette.",
+            "answers": [
+              "I letti sono stretti"
+            ],
+            "why": [
+              "Letti è maschile plurale, quindi stretti.",
+              "Letti is masculine plural, so use stretti."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "prompt": "Oliver apre il valigia.",
+            "answers": [
+              "Oliver apre la valigia"
+            ],
+            "why": [
+              "Valigia è femminile singolare.",
+              "Valigia is feminine singular."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "Perché Teresa dice che adesso la valigia paga?",
+            "options": [
+              "È sul letto.",
+              "È per terra.",
+              "È sul balcone."
+            ],
+            "answer": "È sul letto.",
+            "why": [
+              "La battuta cambia quando la valigia passa sul letto. «Sul» indica la posizione.",
+              "The joke changes when the suitcase goes on the bed. “Sul” tells us where it is."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "Perché ora si vede la sedia?",
+            "options": [
+              "Antonio ha spostato la sedia.",
+              "Teresa ha aperto la finestra.",
+              "La madre ha tolto la foto dalla cornice."
+            ],
+            "answer": "La madre ha tolto la foto dalla cornice.",
+            "why": [
+              "Il bordo copriva la sedia. «Ha tolto» indica l’azione che cambia la situazione.",
+              "The frame hid the chair. “Ha tolto” describes the action that changes this."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-2-2",
+    "story": 0,
+    "chapter": 2,
+    "part": 2,
+    "title": "Il piede sinistro",
+    "text": "Oliver avvicina il telefono al naso. La scarpa è nera, lunga e molto lucida. Sua nonna ha un paio di sandali. Anche l’altra donna porta i sandali.\n\n«Mamma, di chi è la scarpa?»\n\n«Un momento. Cerco gli occhiali.»\n\nOliver conosce bene quel momento. A casa, quando sua madre cerca gli occhiali, lui ha il tempo di preparare il tè, bere il tè e lavare le tazze.\n\nVa in bagno, si lava la faccia e torna in camera. Ancora niente. Apre la foto del bar. Antonio ha il dito su un angolo del foglio, ma dietro la sua mano si vede un pezzo della fotografia di Michele. Si vedono i pantaloni, il primo gradino della casa e un piede.\n\nOliver si siede sul letto. Sul piede sinistro Michele ha solo un calzino a righe.\n\nChiama subito Antonio.\n\n«Scusa, posso chiederti una cosa su tuo padre?»\n\n«Certo.»\n\n«Nella foto, quante scarpe ha?»\n\nPer qualche secondo Oliver sente solo il rumore dei piatti. Poi una voce lontana dice: «Luigi, guarda un po’ tu. Quante scarpe ha papà?»\n\n«Una!» risponde Luigi. «L’altra è ancora a Sorrento?»\n\nI due uomini ridono. Oliver aspetta con il telefono in mano. Finalmente Antonio torna a parlare.\n\n«Oliver, dove hai visto l’altra scarpa?»",
+    "words": [
+      [
+        "lucida",
+        "shiny"
+      ],
+      [
+        "sandali",
+        "sandals"
+      ],
+      [
+        "occhiali",
+        "glasses"
+      ],
+      [
+        "gradino",
+        "step"
+      ],
+      [
+        "calzino",
+        "sock"
+      ],
+      [
+        "a righe",
+        "striped"
+      ],
+      [
+        "lontana",
+        "distant"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Le due donne {0} i sandali. Oliver {1} una parte della foto di Michele. Sul piede {2} Michele ha solo {3} calzino.",
+        "items": [
+          {
+            "grammar": "present",
+            "options": [
+              "porti",
+              "portano",
+              "porta"
+            ],
+            "answer": "portano",
+            "why": [
+              "Le due donne corrisponde a «loro».",
+              "Le due donne corresponds to “they”."
+            ]
+          },
+          {
+            "grammar": "present",
+            "options": [
+              "vede",
+              "vedono",
+              "vediamo"
+            ],
+            "answer": "vede",
+            "why": [
+              "Con Oliver si usa «vede», terza persona singolare.",
+              "Oliver takes “vede”, third person singular."
+            ]
+          },
+          {
+            "grammar": "adjectives",
+            "options": [
+              "sinistra",
+              "sinistri",
+              "sinistro"
+            ],
+            "answer": "sinistro",
+            "why": [
+              "Piede è maschile singolare.",
+              "Piede is masculine singular."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "options": [
+              "uno",
+              "un",
+              "una"
+            ],
+            "answer": "un",
+            "why": [
+              "Davanti alla c di calzino si usa «un».",
+              "Use “un” before the c in calzino."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "adjectives",
+            "prompt": "The shoe is black.",
+            "answers": [
+              "La scarpa è nera",
+              "È nera la scarpa"
+            ],
+            "why": [
+              "Nera concorda con scarpa.",
+              "Nera agrees with scarpa."
+            ]
+          },
+          {
+            "grammar": "present",
+            "prompt": "Oliver calls Antonio straight away.",
+            "answers": [
+              "Oliver chiama subito Antonio",
+              "Oliver chiama Antonio subito",
+              "Oliver telefona subito ad Antonio",
+              "Oliver telefona subito a Antonio",
+              "Oliver chiama immediatamente Antonio",
+              "Oliver chiama Antonio immediatamente"
+            ],
+            "why": [
+              "Chiamare prende il nome direttamente. Con telefonare serve «a».",
+              "Chiamare takes the name directly. Telefonare requires “a”."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "present",
+            "prompt": "Le donne porta i sandali.",
+            "answers": [
+              "Le donne portano i sandali"
+            ],
+            "why": [
+              "Il soggetto è plurale. Portare diventa «portano».",
+              "The subject is plural. Portare becomes “portano”."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "prompt": "Michele ha uno calzino a righe.",
+            "answers": [
+              "Michele ha un calzino a righe"
+            ],
+            "why": [
+              "Calzino inizia con una consonante semplice, come cappello.",
+              "Calzino begins with a simple consonant, like cappello, so use un."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "Dove vede Oliver il calzino a righe?",
+            "options": [
+              "Nella sua valigia.",
+              "Sulla sedia vuota.",
+              "Sul piede sinistro di Michele."
+            ],
+            "answer": "Sul piede sinistro di Michele.",
+            "why": [
+              "«Sul piede sinistro» indica il punto preciso nella foto del bar.",
+              "“Sul piede sinistro” gives the exact spot in the café photo."
+            ]
+          },
+          {
+            "grammar": "present",
+            "prompt": "Chi risponde «Una!» alla domanda di Antonio?",
+            "options": [
+              "La madre di Oliver.",
+              "Luigi.",
+              "Oliver."
+            ],
+            "answer": "Luigi.",
+            "why": [
+              "«Risponde Luigi» ha il soggetto dopo il verbo. È Luigi che conta le scarpe.",
+              "In “risponde Luigi” the subject follows the verb. Luigi counts the shoes."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-2-3",
+    "story": 0,
+    "chapter": 2,
+    "part": 3,
+    "title": "La regola di Michele",
+    "text": "«Su una sedia, vicino a mia nonna.»\n\n«Allora funziona ancora!» dice Antonio.\n\n«Che cosa funziona?»\n\n«Il gioco di papà. Senti, qui c’è troppa gente. Ti mando una foto dopo pranzo.»\n\nOliver resta con l’orecchio sul telefono anche dopo la fine della chiamata. Odia i giochi senza regole. Da piccolo, prima di giocare a carte con sua nonna, scriveva le regole su un foglio. Rosa cambiava sempre qualcosa quando perdeva.\n\nFinalmente arriva un messaggio da Sydney. «Ho trovato gli occhiali. La scarpa non la conosco. Ma guarda il retro.»\n\nDietro la fotografia ci sono poche parole in italiano. Oliver legge ad alta voce: «Per Rosa. Una qui e una là. Adesso tocca a te».\n\nNella foto ci sono due donne, due finestre, due vasi di fiori. E una sola scarpa. Oliver prende una delle sue scarpe e la mette sulla sedia vicino al balcone. Fa una foto e la manda a sua madre.\n\n«Così?»\n\n«Oliver, quella è la mia scarpa da tennis!»\n\nLui guarda il numero sotto la scarpa. Trentotto. Apre la valigia e cerca l’altra. Quarantatré.\n\nOra ricorda le sue scarpe e quelle di sua madre, tutte insieme vicino alla valigia, ieri mattina a Sydney. Le due scarpe sono bianche e hanno le stesse righe blu.\n\n«Mamma, domani vai a correre?»\n\n«Con un piede solo, amore.»",
+    "words": [
+      [
+        "gioco",
+        "game"
+      ],
+      [
+        "regole",
+        "rules"
+      ],
+      [
+        "giocare a carte",
+        "to play cards"
+      ],
+      [
+        "retro",
+        "back"
+      ],
+      [
+        "tocca a te",
+        "it’s your turn"
+      ],
+      [
+        "vasi",
+        "flowerpots"
+      ],
+      [
+        "andare a correre",
+        "to go for a run"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Da piccolo Oliver {0} le regole. Rosa le cambiava quando {1}. Oggi Oliver legge un messaggio {2} retro della foto. Poi manda una foto {3} madre.",
+        "items": [
+          {
+            "grammar": "imperfect",
+            "options": [
+              "scriveva",
+              "scrivevano",
+              "scrivevamo"
+            ],
+            "answer": "scriveva",
+            "why": [
+              "Scriveva descrive un’abitudine di Oliver da bambino.",
+              "Scriveva describes Oliver’s childhood habit."
+            ]
+          },
+          {
+            "grammar": "imperfect",
+            "options": [
+              "perdevano",
+              "perdevate",
+              "perdeva"
+            ],
+            "answer": "perdeva",
+            "why": [
+              "Rosa perdeva più volte nel tempo. Il soggetto è singolare.",
+              "Rosa lost on repeated occasions. The subject is singular."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "sulla",
+              "sul",
+              "sui"
+            ],
+            "answer": "sul",
+            "why": [
+              "Il retro richiede su + il, cioè sul.",
+              "With il retro, su + il becomes sul."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "a sua",
+              "a suo",
+              "ai suoi"
+            ],
+            "answer": "a sua",
+            "why": [
+              "Si manda qualcosa a qualcuno. Madre è femminile singolare.",
+              "Send something “a” someone. Madre is feminine singular."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "expressions",
+            "prompt": "Now it’s your turn.",
+            "answers": [
+              "Adesso tocca a te",
+              "Ora tocca a te",
+              "Adesso è il tuo turno",
+              "Ora è il tuo turno",
+              "Tocca a te adesso",
+              "Tocca a te ora"
+            ],
+            "why": [
+              "Per indicare un turno si dice «tocca a» seguito dalla persona.",
+              "Use “tocca a” followed by the person whose turn it is."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "I’ve found my glasses.",
+            "answers": [
+              "Ho trovato gli occhiali",
+              "Ho trovato i miei occhiali",
+              "Ho ritrovato gli occhiali",
+              "Ho ritrovato i miei occhiali",
+              "Io ho trovato gli occhiali",
+              "Io ho trovato i miei occhiali"
+            ],
+            "why": [
+              "Il passato prossimo di trovare si forma con avere e trovato.",
+              "The passato prossimo of trovare uses avere and trovato."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "adjectives",
+            "prompt": "Le scarpe sono bianchi.",
+            "answers": [
+              "Le scarpe sono bianche"
+            ],
+            "why": [
+              "Al femminile plurale bianco diventa bianche, con h.",
+              "The feminine plural of bianco is bianche, with an h."
+            ]
+          },
+          {
+            "grammar": "imperfect",
+            "prompt": "Da piccolo Oliver giocavano a carte.",
+            "answers": [
+              "Da piccolo Oliver giocava a carte"
+            ],
+            "why": [
+              "Per un’abitudine di una sola persona si usa qui giocava.",
+              "For one person’s past habit, use giocava here."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "prepositions",
+            "prompt": "Dove sono scritte le parole «Adesso tocca a te»?",
+            "options": [
+              "Sul foglio di Antonio.",
+              "Sul retro della fotografia.",
+              "Sotto una scarpa."
+            ],
+            "answer": "Sul retro della fotografia.",
+            "why": [
+              "La madre dice di guardare dietro la foto. «Sul retro» significa proprio lì.",
+              "His mother says to look behind the photo. “Sul retro” means on the back."
+            ]
+          },
+          {
+            "grammar": "adjectives",
+            "prompt": "Perché è facile confondere le scarpe da tennis?",
+            "options": [
+              "Hanno gli stessi colori.",
+              "Hanno lo stesso numero.",
+              "Sono tutte e due nere."
+            ],
+            "answer": "Hanno gli stessi colori.",
+            "why": [
+              "Sono bianche con righe blu. Stessi concorda con colori, anche se i numeri sono diversi.",
+              "Both are white with blue stripes. Stessi agrees with colori, even though the sizes differ."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "australia-2-4",
+    "story": 0,
+    "chapter": 2,
+    "part": 4,
+    "chapterEnd": true,
+    "title": "Il posto di chi fa la foto",
+    "text": "Alle tre Oliver è ancora in camera. Ha mangiato un panino sul balcone e ha dormito venti minuti con le scarpe da tennis in mano. Lo sveglia il telefono.\n\nAntonio ha mandato due fotografie. Nella prima ci sono tre bambini in costume da bagno. Sulla sabbia, accanto a loro, c’è un cappello di paglia. Nella seconda c’è Michele con il cappello in testa. Ai suoi piedi ci sono sei piccole ciabatte.\n\nSotto le foto c’è un messaggio. «Quello magro sono io. Quel giorno ho fatto la mia prima fotografia. Avevo sette anni. Papà ha messo le nostre ciabatte davanti a lui. Così nella sua foto ci siamo anche noi.»\n\nOliver torna a guardare la foto di Rosa. Ora sa dove si trova Michele. È dietro la macchina fotografica, con un piede senza scarpa. Ma chi ha fatto la foto di Michele?\n\nSul telefono arriva un ultimo messaggio. «Scusa, prima ho tagliato la parte in basso. Ecco la foto intera.»\n\nQuesta volta si vede bene la strada davanti ai gradini. Oliver cerca i sandali di Rosa. Invece, in fondo alla foto, vede una borsa bianca aperta. Dentro ci sono i fiori di sua nonna.\n\nE dietro la borsa, seduto per terra, c’è una bambina con un vestito a fiori.\n\nOliver chiama sua madre. A Sydney è notte. Dopo quattro squilli sente la sua voce.\n\n«Mamma, quanti anni avevi nel settembre del 1968?»",
+    "words": [
+      [
+        "costume da bagno",
+        "swimsuit"
+      ],
+      [
+        "sabbia",
+        "sand"
+      ],
+      [
+        "cappello di paglia",
+        "straw hat"
+      ],
+      [
+        "ciabatte",
+        "flip-flops"
+      ],
+      [
+        "macchina fotografica",
+        "camera"
+      ],
+      [
+        "intera",
+        "whole"
+      ],
+      [
+        "squilli",
+        "rings"
+      ]
+    ],
+    "blocks": {
+      "fill": {
+        "text": "Antonio {0} due foto. Nella prima ci sono tre bambini {1} spiaggia. Nella seconda Michele porta {2} cappello. Davanti a lui ci sono sei ciabatte {3}.",
+        "items": [
+          {
+            "grammar": "past",
+            "options": [
+              "hanno mandato",
+              "avete mandato",
+              "ha mandato"
+            ],
+            "answer": "ha mandato",
+            "why": [
+              "Antonio è una persona sola. Si usa ha con il participio mandato.",
+              "Antonio is one person. Use ha with the participle mandato."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "options": [
+              "sui",
+              "sulla",
+              "sullo"
+            ],
+            "answer": "sulla",
+            "why": [
+              "Su + la spiaggia diventa sulla spiaggia.",
+              "Su + la spiaggia becomes sulla spiaggia."
+            ]
+          },
+          {
+            "grammar": "articles",
+            "options": [
+              "il",
+              "lo",
+              "la"
+            ],
+            "answer": "il",
+            "why": [
+              "Cappello è maschile e inizia con c seguita da vocale.",
+              "Cappello is masculine and begins with c followed by a vowel."
+            ]
+          },
+          {
+            "grammar": "adjectives",
+            "options": [
+              "piccolo",
+              "piccoli",
+              "piccole"
+            ],
+            "answer": "piccole",
+            "why": [
+              "Piccole concorda con ciabatte, femminile plurale.",
+              "Piccole agrees with ciabatte, feminine plural."
+            ]
+          }
+        ]
+      },
+      "translate": {
+        "items": [
+          {
+            "grammar": "imperfect",
+            "prompt": "I was seven years old.",
+            "answers": [
+              "Avevo sette anni",
+              "Io avevo sette anni",
+              "Avevo 7 anni",
+              "Io avevo 7 anni"
+            ],
+            "why": [
+              "In italiano l’età si esprime con avere. Per l’età nel ricordo si usa l’imperfetto.",
+              "Italian uses avere for age. Use the imperfect for age in a memory."
+            ]
+          },
+          {
+            "grammar": "past",
+            "prompt": "Who took the photo of Michele?",
+            "answers": [
+              "Chi ha fatto la foto di Michele",
+              "Chi ha scattato la foto di Michele",
+              "Chi ha fatto la fotografia di Michele",
+              "Chi ha scattato la fotografia di Michele",
+              "Chi ha fotografato Michele"
+            ],
+            "why": [
+              "Fare una foto e scattare una foto sono entrambi naturali. Qui l’azione è conclusa.",
+              "Both fare una foto and scattare una foto sound natural. The action is complete."
+            ]
+          }
+        ]
+      },
+      "correct": {
+        "items": [
+          {
+            "grammar": "present",
+            "prompt": "Sulla sabbia ci sono un cappello.",
+            "answers": [
+              "Sulla sabbia c’è un cappello",
+              "C’è un cappello sulla sabbia"
+            ],
+            "why": [
+              "Per un solo cappello serve c’è.",
+              "Use c’è for a single hat."
+            ]
+          },
+          {
+            "grammar": "adjectives",
+            "prompt": "La borsa bianca è aperto.",
+            "answers": [
+              "La borsa bianca è aperta"
+            ],
+            "why": [
+              "Aperta e bianca concordano con borsa.",
+              "Aperta and bianca both agree with borsa."
+            ]
+          }
+        ]
+      },
+      "comprehend": {
+        "items": [
+          {
+            "grammar": "past",
+            "prompt": "Perché Michele ha messo sei ciabatte davanti a sé?",
+            "options": [
+              "Per mostrare che anche i bambini sono lì.",
+              "Per asciugare le ciabatte.",
+              "Per contare i bambini."
+            ],
+            "answer": "Per mostrare che anche i bambini sono lì.",
+            "why": [
+              "Antonio spiega il gesto del padre. «Ha messo» è il passato prossimo di mettere.",
+              "Antonio explains his father’s gesture. “Ha messo” is the passato prossimo of mettere."
+            ]
+          },
+          {
+            "grammar": "prepositions",
+            "prompt": "Dove si trova la bambina nella foto intera?",
+            "options": [
+              "In braccio a Michele.",
+              "Sui gradini della chiesa.",
+              "Dietro la borsa bianca."
+            ],
+            "answer": "Dietro la borsa bianca.",
+            "why": [
+              "Dietro indica la posizione della bambina rispetto alla borsa. L’identità è ancora incerta.",
+              "Dietro locates the girl behind the bag. Her identity is still uncertain."
             ]
           }
         ]
