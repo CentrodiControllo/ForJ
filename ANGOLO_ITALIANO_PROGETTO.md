@@ -1,0 +1,148 @@
+# L'angolo Italiano di J
+*By P.*
+
+## Documento unico di progetto
+Versione 0.2 — 12 dicembre 2026 — Prima struttura grafica
+
+Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
+
+## 1. Scheda tecnica e obiettivi
+Applicazione web personale, regalo per un amico australiano appassionato di italiano. Percorso A2, B1, B2, C1, con studio libero e lezioni di circa dieci minuti. Nessun obbligo quotidiano, penalizzazione, classifica, vite, serie di giorni consecutivi o notifiche insistenti. Nessun abbonamento obbligatorio né IA necessaria per l'uso ordinario. La struttura grafica e le componenti riutilizzabili saranno derivate da Quality Library (QL), senza alterare QL o collegare i dati a Control Room.
+
+Destinatario: J. Autore/amministratore: P. Lingua dell'interfaccia e delle spiegazioni: italiano e inglese, selezionabili liberamente a ogni livello.
+
+## 2. Identità grafica
+- Titolo esatto: **L'angolo Italiano di J**, su una sola riga quando possibile; sotto, centrato e piccolo, esclusivamente **By P.**. Sui dispositivi stretti adattare la dimensione senza tagliare il titolo.
+- Liquid Glass, pannelli traslucidi, riflessi, angoli arrotondati, onde morbide ispirate al tricolore; atmosfera adulta, elegante e rilassante.
+- Palette A: verde salvia #829B83, avorio #F8F5ED, terracotta #B85C50; verde profondo #365B46, antracite #303633, bianco #FFFFFF. Codici proposti, da validare per contrasto e leggibilità.
+- Modalità chiara/scura; menu laterale con icone e nomi su PC, compatto sui dispositivi piccoli. Layout adattabile a PC, tablet e smartphone.
+- Logo preliminare: libro aperto con richiamo al tricolore; da finalizzare.
+
+## 3. Navigazione e Home
+| Sezione | Funzione |
+|---|---|
+| Home | Ripresa attività e accessi rapidi |
+| Lezione quotidiana | Paragrafo e quattro esercizi collegati |
+| Esercizi | Allenamento libero per livello e argomento |
+| Storie | Otto romanzi originali |
+| Biblioteca | Libri personali e chat appunti |
+| Grammatica | Manuale bilingue di consultazione immediata |
+| Vocabolario | Dizionario personale e flashcard |
+| Ripasso | Errori e consolidamento facoltativo |
+| Progressi | Avanzamento personale |
+| Impostazioni | Lingua, livello, aspetto, lettura, account e dati |
+
+Home: testata con nome e firma, selettore IT/EN, saluto «Ciao, J!», messaggio «Un piccolo viaggio nella lingua italiana, ogni volta che vuoi». Scheda principale «La tua prossima lezione», con storia, capitolo, paragrafo, ripresa e durata indicativa. Seguono «Continua a leggere», «La mia biblioteca», «Allenati liberamente» (quattro accessi), «La parola del giorno» (traduzione, esempio, salvataggio), «Il tuo viaggio finora» (lezioni, parole, capitoli). In fondo: «Fatto con affetto, per te. — P.» come proposta grafica già mostrata. Nessun indicatore di inattività. Al primo accesso scelta libera di livello e storia; dopo completamento proposta della lezione successiva. Nessun blocco tra livelli.
+
+## 4. Lezioni ed esercizi
+La lezione parte da un paragrafo della storia scelta, seguito da tutti e quattro i blocchi di esercizi pertinenti al testo. Durata orientativa 10 minuti; non è un limite. Salvataggio delle risposte e ripresa dal punto raggiunto. Riepilogo finale con spiegazioni e nuove parole. Ogni tipologia è utilizzabile anche autonomamente.
+
+| Tipologia | Descrizione |
+|---|---|
+| Completa il testo | Mini-paragrafo con più spazi, verbi, pronomi, preposizioni, congiunzioni o lessico; scelta o inserimento secondo difficoltà |
+| Traduzione | Principalmente inglese → italiano; ammettere varianti corrette |
+| Trova e correggi gli errori | Frasi o brevi paragrafi con errori realistici |
+| Comprensione | Domande sul paragrafo, anche a scelta multipla |
+
+Esclusi gli esercizi di ascolto. Pronuncia delle singole parole eventualmente valutabile in futuro, non requisito. Correzioni con spiegazioni bilingui e link alla scheda grammaticale; consultazione senza perdere risposte. Per traduzione libera, una correzione senza IA non può riconoscere ogni variante valida: prevedere risposte alternative e una modalità di autocontrollo da definire, evitando di classificare automaticamente come errore ogni risposta non prevista.
+
+## 5. Storie originali
+Due storie per livello, otto totali. Trame coinvolgenti, personaggi ricorrenti, dialoghi, sviluppo narrativo e colpi di scena. Non semplici testi scolastici. Titoli e sinossi seguenti sono proposte da finalizzare.
+
+| Livello | Titolo | Genere e premessa |
+|---|---|---|
+| A2 | Un australiano in Italia | Viaggio e commedia; amicizie e situazioni quotidiane |
+| A2 | Il segreto del piccolo caffè | Mistero; una lettera dimenticata avvia una ricerca |
+| B1 | Il mistero di Napoli | Giallo; un ritrovamento in un appartamento nasconde un segreto |
+| B1 | Un biglietto senza ritorno | Avventura; un viaggio in Italia cambia una vita |
+| B2 | Le lettere mai spedite | Sentimentale; lettere e segreti familiari |
+| B2 | L'ultimo ospite | Thriller; una scomparsa in una villa isolata |
+| C1 | L'ombra del passato | Thriller storico; un restauratore scopre un dettaglio nascosto |
+| C1 | Quello che non ci siamo detti | Psicologico; amicizia, scelte e punti di vista diversi |
+
+Dimensionamento indicativo, non impegno definitivo:
+| Livello | Capitoli per storia | Unità per capitolo | Parole per unità | Lezioni per livello (2 storie) |
+|---|---:|---:|---:|---:|
+| A2 | 20 | 4 | 80–120 | 160 |
+| B1 | 20 | 4 | 100–150 | 160 |
+| B2 | 25 | 4 | 150–200 | 200 |
+| C1 | 25 | 4 | 180–250 | 200 |
+
+Totale orientativo: 180 capitoli, 720 lezioni, 2.880 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
+
+Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; nessuna storia è ancora scritta o validata integralmente.
+
+## 6. Biblioteca personale
+L'utente può aggiungere libri PDF e altri materiali compatibili, che ha diritto di utilizzare. Lettore con pagine, zoom, schermo intero, segnalibro automatico. Layout indicativo 70% lettore e 30% appunti su PC, pannello apribile/chiudibile su telefono. Chat appunti cronologica, non IA, associata al libro e possibilmente alla pagina; possibilità di trasferire parole al vocabolario. Verificare formati, gestione file, limiti di spazio, sincronizzazione e recupero dei documenti. Non incorporare materiale protetto senza autorizzazione.
+
+## 7. Grammatica
+Manuale indipendente dalle lezioni, ricercabile, con categorie e sottocategorie e selettore IT/EN immediato. Schede consultabili anche durante esercizi e lettura senza perdere lo stato; preferiti ed esercizi collegati.
+
+| Categoria | Sottocategorie indicative |
+|---|---|
+| Verbi | Indicativo, congiuntivo, condizionale, imperativo, infinito, participio, gerundio, irregolari, riflessivi |
+| Avverbi | Tempo, luogo, modo, quantità, frequenza |
+| Pronomi | Personali, diretti, indiretti, combinati, relativi, ci e ne |
+| Preposizioni | Semplici, articolate, utilizzo |
+| Articoli | Determinativi, indeterminativi, partitivi |
+| Nomi | Genere, numero, plurali irregolari |
+| Aggettivi | Qualificativi, possessivi, comparativi, superlativi |
+| Congiunzioni | Coordinanti, subordinanti |
+| Sintassi | Costruzione della frase, periodo ipotetico, discorso diretto e indiretto |
+| Espressioni | Modi di dire, colloquiale, registro formale/informale |
+
+Ogni scheda: regola bilingue, quando si usa, esempi tradotti, tabelle quando utili, eccezioni, errori tipici degli anglofoni, esercizi pertinenti. Programma dettagliato per livello da sviluppare.
+
+## 8. Vocabolario personale
+Aggiunta da storie, lezioni, appunti o manualmente. Scheda con termine, traduzione, categoria, esempio, nota, stato (da imparare, in ripasso, imparata). Ricerca IT/EN e filtri per categoria, livello, provenienza e stato. Flashcard IT→EN e EN→IT, rivelazione risposta, «La conosco»/«Da ripassare». Riproporre più spesso le parole difficili, senza obblighi.
+
+## 9. Ripasso e progressi
+Registrare errori con domanda, risposta, soluzione, spiegazione, argomento, data e frequenza. Suggerire ripasso e consultazione grammaticale; ripetizione facoltativa, senza scadenze punitive. Intervalli 1, 3, 7, 15, 30 giorni sono solo una proposta da affinare, non notifiche o obblighi. Considerare superato un errore dopo risposte corrette ripetute; criteri da definire. Progressi informativi: livello scelto, lezioni completate, parole imparate, capitoli letti e avanzamento per livello. Non equivalgono a una certificazione linguistica. Nessun esame necessario per accedere ai livelli successivi.
+
+## 10. Impostazioni
+Lingua IT/EN, livello A2–C1 libero, tema chiaro/scuro, dimensione del carattere, account personale, backup e sincronizzazione. Modalità tecniche ancora da definire. Tutti i contenuti devono risultare accessibili indipendentemente dal livello scelto.
+
+## 11. Architettura tecnica e sicurezza — da verificare
+QL è la base da esaminare: struttura file, navigazione, CSS, lettore, appunti, gestione dati, librerie, autenticazione, PWA e hosting. Analisi preliminare in sola lettura del ramo main effettuata: index.html, library.css, glass.mjs, appearance.mjs, library.mjs, workspace.mjs, views.mjs e README. QL usa PDF.js, Firebase e Google Drive; workspace importa Español 360°. Riutilizzo selettivo ancora da verificare nel dettaglio. Proposta: nuovo repository indipendente e, se necessario, progetto Firebase dedicato. GitHub Pages/PWA sono ipotesi, non decisioni tecniche validate. Non copiare configurazioni, dati personali o credenziali di QL; verificare licenze delle librerie, isolamento dei dati, regole di accesso, storage e costi/quote prima di pubblicare. Una pagina pubblica non rende privati i file statici: se si desidera riservatezza anche dei contenuti, definire accesso e hosting adeguati. Non esporre chiavi segrete nel codice client. Valutare accesso dall'Australia, sincronizzazione fra dispositivi, gestione PDF e backup ripristinabile. I contenuti didattici dovranno avere identificativi stabili e collegamenti tra storia, unità, esercizio, grammatica e vocabolario. Separare avanzamenti, appunti e libri personali dai contenuti distribuiti.
+
+## 12. Registro attività
+### Completate (solo progettazione)
+- [x] Obiettivo, destinatario, filosofia senza stress, quattro livelli.
+- [x] Nome, firma e direzione grafica A.
+- [x] Struttura Home, menu e navigazione concettuale.
+- [x] Quattro tipologie di esercizi e lezione basata sulla lettura.
+- [x] Otto storie con doppia modalità lettura/studio.
+- [x] Biblioteca, chat appunti, grammatica bilingue.
+- [x] Vocabolario, flashcard, ripasso facoltativo e progressi.
+- [x] Prima stesura del documento unico.
+
+### Da fare — ordine proposto
+- [x] Analisi preliminare QL in sola lettura; analisi approfondita dei componenti da integrare ancora da fare.
+- [ ] Concordare architettura, hosting, autenticazione, sincronizzazione, storage e costi.
+- [ ] Creare copia di sicurezza e progetto indipendente, senza dati di QL.
+- [x] Prima struttura grafica, Home, navigazione e interfaccia bilingue (prototipo).
+- [ ] Definire schema dei contenuti e programma didattico A2–C1.
+- [ ] Realizzare una unità pilota completa con quattro esercizi e scheda grammaticale.
+- [ ] Collaudare modalità lettura/studio, salvataggi, correzioni e durata indicativa.
+- [ ] Implementare biblioteca, lettore, appunti, vocabolario, flashcard, ripasso e progressi.
+- [ ] Scrivere, revisionare e integrare gli otto romanzi e i relativi contenuti.
+- [ ] Verificare accessibilità, IT/EN, layout PC/mobile, tema scuro, sicurezza e ripristino dati.
+- [ ] Finalizzare logo, account J, pubblicazione e installazione se prevista.
+- [ ] Completare manuali amministratore e utente, registrare versione verificata.
+
+## 13. Manuale amministratore — bozza
+P. gestirà contenuti, aggiornamenti e configurazione del progetto. Lavorare sulla copia indipendente, non su QL. Prima delle modifiche importanti creare backup. Se un assistente autorizzato scrive direttamente nei file locali, chiudere VS Code per evitare sovrascritture. Dopo modifiche verificare con Ctrl+F5 nel browser. Mantenere questo documento aggiornato indicando file modificati, motivazioni, verifiche e problemi. Procedure di installazione, gestione account, pubblicazione, backup e ripristino da completare dopo la scelta tecnica e i collaudi. Non attribuire privilegi amministrativi a J senza decisione esplicita.
+
+## 14. Manuale utente — bozza
+J potrà selezionare lingua e livello, scegliere una storia, leggere liberamente oppure iniziare una lezione. Potrà interrompere e riprendere, esercitarsi liberamente, consultare la grammatica, salvare parole, ripassare flashcard ed errori quando desidera, aggiungere libri e appunti e visualizzare i progressi. Non è previsto alcun obbligo giornaliero. Le istruzioni precise dei pulsanti, schermate, account e backup saranno completate dopo il collaudo dell'app effettiva.
+
+## 15. Registro modifiche, verifiche e versione funzionante
+| Data | Versione | Modifica | Verifica |
+|---|---|---|---|
+| 12/12/2026 | 0.1 | Consolidamento delle decisioni funzionali e delle proposte | Documento creato; nessun codice modificato o collaudato |
+
+| 12/12/2026 | 0.2 | Prototipo indipendente: index.html, style.css, app.js, icon.svg. CSS e JS nuovi, ispirati alla grafica QL; nessuna modifica a QL. | Sintassi JS verificata con Node; interfaccia testata in Chromium con risorse incorporate. Navigazione, IT/EN, tema, livello, salvataggio parola in memoria e filtro storie; nessuno scorrimento orizzontale a 360, 768, 1366 px. |
+
+Ultima versione: 0.2, prototipo grafico. Cartella locale creata dall'utente: Desktop\WebApp\Web App - AngoloItaliano. Repository indipendente previsto AngoloItaliano, non ancora creato. Nessun collegamento a Control Room, nessuna configurazione Firebase o Drive copiata. ZIP consegnato per estrazione manuale. Nessuna copia di sicurezza necessaria per la cartella nuova e vuota; verificare prima di sovrascrivere eventuali file.
+
+Il prototipo contiene dieci viste navigabili, impostazioni di lingua, tema, livello e testo, otto schede di romanzi senza testo, categorie grammaticali senza contenuti, sette parole dimostrative a rotazione, aggiunta/rimozione vocaboli e contatori iniziali a zero. Preferenze e parole usano localStorage con chiave dedicata angoloItaliano.v01, ma persistenza non verificata. Le funzioni di lettura/studio non disponibili sono indicate come in preparazione. Nessun account, sincronizzazione, lettore PDF, appunti, esercizi, flashcard o PWA implementato. I test di caricamento diretto tramite URL/file sono stati bloccati dalle restrizioni dell'ambiente; il test ha incorporato CSS e JS nel documento, non certifica l'apertura dei file sul PC dell'utente. Prossimo passo: estrarre il pacchetto nella cartella indipendente e verificare la Home in Edge. Dopo conferma, integrare biblioteca e lettore.
