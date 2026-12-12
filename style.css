@@ -39,3 +39,7 @@ body{isolation:isolate;background:var(--paper)}
 
 /* v0.9 progressi e ripasso */
 .progress-level,.review-tools{margin-bottom:16px}.progress-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:16px 0}.progress-metric{text-align:center;padding:18px 12px}.progress-metric strong,.progress-number{font-size:2rem;color:var(--green);font-weight:700}.progress-metric p{margin:4px 0}.progress-row{margin:14px 0}.progress-row>div{display:flex;justify-content:space-between;gap:8px}.progress-row progress{width:100%;height:12px;accent-color:var(--green)}.review-tools .book-field{max-width:320px}.study-review .book-field{max-width:600px;margin-top:12px}
+
+/* Banner Home: richiamo discreto al tricolore, nell'angolo inferiore destro. */
+.hero{background:radial-gradient(ellipse 42% 85% at 105% 110%,#db5260b8 0%,#e8848390 25%,#fff9 48%,transparent 78%),linear-gradient(120deg,#00663eef 0%,#07854cf0 48%,#35b77cce 100%)}
+.dark .hero{background:radial-gradient(ellipse 42% 85% at 105% 110%,#c94b57a6 0%,#d87b7880 25%,#ffffff66 48%,transparent 78%),linear-gradient(120deg,#005c39,#087c48 60%,#239762)}
