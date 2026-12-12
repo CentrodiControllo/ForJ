@@ -162,3 +162,6 @@ Repository indipendente: CentrodiControllo/ForJ, ramo main; GitHub Pages attivat
 - Appunti: comando Al vocabolario, inserimento parola e traduzione inglese, salvataggio locale con riferimento al libro; visualizzazione e rimozione in Vocabolario. Flashcard e sincronizzazione ancora da realizzare.
 - File modificati: library.js, app.js, style.css, index.html, questo documento. Sintassi JS verificata prima dei commit; pubblicazione e collaudo reale da confermare. Nessuna modifica a Quality Library; backup locale sul PC ancora da allineare.
 - Collaudo utente: Ctrl+F5, aprire PDF già presente, generare copertina, avanzare di pagina, riaprire libro, verificare appunti esistenti e inviare una parola al vocabolario. Verificare anche zoom e schermo intero. I dati personali non sono ancora sincronizzati né inclusi in backup; usare documenti di prova.
+
+### 12/12/2026 — v0.5.1
+Utente conferma funzionamento v0.5 e richiede −/+ per navigare tra pagine, non per lo zoom. Modificati library.js e index.html: − pagina precedente, + pagina successiva, contatore tra i due; zoom mantenuto con pulsanti testuali Riduci zoom/Aumenta zoom (IT/EN). Sintassi JS verificata; nuovo collaudo online da confermare. Nessuna modifica a Quality Library. Versione precedente recuperabile dal commit 147f4f3e77d527614c326a028e3689795618373d.
