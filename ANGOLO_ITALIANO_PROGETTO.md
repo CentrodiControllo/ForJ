@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.14 — 12 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.15 — 12 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -66,7 +66,7 @@ Dimensionamento indicativo, non impegno definitivo:
 
 Totale orientativo: 90 capitoli, 360 lezioni, 1.440 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
 
-Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; il romanzo A2 è completo nella v0.14. Per gli altri livelli restano da realizzare i tre romanzi e i relativi esercizi.
+Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; A2 e B1 sono completi. Restano da realizzare B2 e C1 con i relativi esercizi.
 
 ## 6. Biblioteca personale
 L'utente può aggiungere libri PDF e altri materiali compatibili, che ha diritto di utilizzare. Lettore con pagine, zoom, schermo intero, segnalibro automatico. Layout indicativo 70% lettore e 30% appunti su PC, pannello apribile/chiudibile su telefono. Chat appunti cronologica, non IA, associata al libro e possibilmente alla pagina; possibilità di trasferire parole al vocabolario. Verificare formati, gestione file, limiti di spazio, sincronizzazione e recupero dei documenti. Non incorporare materiale protetto senza autorizzazione.
@@ -234,3 +234,32 @@ Verifiche superate in Chrome con dati temporanei. Quattro schede complessive e u
 **Verifiche.** Eseguire `node --test tests/romanzo-a2.test.cjs` per ricontrollare indice, ordine e identificativi, conteggi, opzioni e risposte, spiegazioni e collegamenti. Superati 81 test e il confronto con le prime 12 unità del commit precedente. Chrome locale con profili temporanei ha completato il percorso da zero e quello dal capitolo 3, con lettura separata, salto nell’indice, esercizi, cambio lingua e conteggio finale. Verificata anche la comparsa dei collegamenti in caso di errore nelle nuove lezioni e la larghezza dell’indice in un riquadro di 360 px.
 
 **Lavoro residuo.** Restano la prova con un lettore A2 reale e la verifica editoriale indipendente, il collaudo generale su dispositivi fisici e browser diversi, le copertine definitive, l’ampliamento del manuale e i tre romanzi B1–C1. Account, cloud e sincronizzazione restano da discutere. Il sito non offre ancora il ripristino dei dati personali.
+
+### 12/12/2026 — v0.15 · Il mistero di Napoli completo
+
+1. La casa sopra il teatro
+2. Il lato della strada
+3. Quello che non ho detto
+4. La casa delle meraviglie
+5. Il prezzo di una copia
+6. Una sala piena di testimoni
+7. Quattro chili e duecento grammi
+8. La Balena
+9. La colpa di Vera
+10. Una notte al Santa Marta
+11. Il secondo viaggio
+12. La signora in rosso
+13. I tre figli di Vittorio
+14. La festa di ottobre
+15. Il ragazzo della fila C
+16. La prova del filo
+17. Il primo ordine
+18. La casa delle risposte
+19. La domenica dell’asta
+20. Un altro finale
+
+**Trama e contenuti.** Mentre svuota l’appartamento del padre, Lidia trova un modellino del teatro Mercurio. Un dettaglio sulla scala di servizio la riporta alla sera in cui è scomparso un automa. In napoli-data.js il romanzo comprende 21.516 parole narrative, 80 unità da 250 a 300 parole, 480 voci di glossario contando le ricorrenze e 320 blocchi. Le 800 risposte richieste comprendono 320 completamenti, 160 traduzioni con varianti, 160 correzioni e 160 domande di comprensione. Spiegazioni in italiano e inglese e collegamenti alle schede grammaticali.
+
+**Uso.** Scegliere B1 in Impostazioni, poi Storie → Il mistero di Napoli. Lettura libera e studio hanno progressi separati. L’indice consente di scegliere capitolo e unità anche negli esercizi. A fine romanzo si può tornare alle unità completate. Il passaggio di livello resta manuale.
+
+**Integrazione e verifica.** Aggiornati index.html, app.js e study.js. Dati A2 e chiavi locali invariati. Punto di ripristino del codice 1d6b3e1. Eseguire `node --test tests/romanzo-a2.test.cjs tests/romanzo-b1.test.cjs` per i 162 test strutturali. In Chrome locale verificati entrambi i percorsi, il completamento B1 con A2 già salvato, i filtri, l’indice anche a 360 px, il cambio lingua, le varianti e i collegamenti in caso di errore. Restano da verificare su dispositivi fisici e con lettori reali la fruibilità e l’adeguatezza al livello. Le risposte libere usano varianti prestabilite e autovalutazione. Restano in preparazione B2 e C1. Sincronizzazione e backup personali da discutere.
