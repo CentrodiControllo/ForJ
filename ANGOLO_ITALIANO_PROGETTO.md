@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.15 — 12 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.16 — 13 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -66,7 +66,7 @@ Dimensionamento indicativo, non impegno definitivo:
 
 Totale orientativo: 90 capitoli, 360 lezioni, 1.440 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
 
-Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; A2 e B1 sono completi. Restano da realizzare B2 e C1 con i relativi esercizi.
+Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; A2, B1 e B2 sono completi. Resta da realizzare C1 con i relativi esercizi.
 
 ## 6. Biblioteca personale
 L'utente può aggiungere libri PDF e altri materiali compatibili, che ha diritto di utilizzare. Lettore con pagine, zoom, schermo intero, segnalibro automatico. Layout indicativo 70% lettore e 30% appunti su PC, pannello apribile/chiudibile su telefono. Chat appunti cronologica, non IA, associata al libro e possibilmente alla pagina; possibilità di trasferire parole al vocabolario. Verificare formati, gestione file, limiti di spazio, sincronizzazione e recupero dei documenti. Non incorporare materiale protetto senza autorizzazione.
@@ -263,3 +263,39 @@ Verifiche superate in Chrome con dati temporanei. Quattro schede complessive e u
 **Uso.** Scegliere B1 in Impostazioni, poi Storie → Il mistero di Napoli. Lettura libera e studio hanno progressi separati. L’indice consente di scegliere capitolo e unità anche negli esercizi. A fine romanzo si può tornare alle unità completate. Il passaggio di livello resta manuale.
 
 **Integrazione e verifica.** Aggiornati index.html, app.js e study.js. Dati A2 e chiavi locali invariati. Punto di ripristino del codice 1d6b3e1. Eseguire `node --test tests/romanzo-a2.test.cjs tests/romanzo-b1.test.cjs` per i 162 test strutturali. In Chrome locale verificati entrambi i percorsi, il completamento B1 con A2 già salvato, i filtri, l’indice anche a 360 px, il cambio lingua, le varianti e i collegamenti in caso di errore. Restano da verificare su dispositivi fisici e con lettori reali la fruibilità e l’adeguatezza al livello. Le risposte libere usano varianti prestabilite e autovalutazione. Restano in preparazione B2 e C1. Sincronizzazione e backup personali da discutere.
+
+### 13/12/2026 — v0.16 · Le lettere mai spedite completo
+
+1. Il ritorno allo Stella
+2. Il prezzo in lire
+3. La ricevuta numero diciotto
+4. Il turno del mercoledì
+5. A casa tutto bene
+6. La chiave nel portafoglio
+7. Una domanda a testa
+8. Due feste e un pappagallo
+9. Febbraio senza suono
+10. Una lettera da Lisbona
+11. La frase sul vetro
+12. La stanza dei pesci
+13. Due chili di limoni
+14. La stanza viola
+15. Il timbro di Milano
+16. Il posto numero nove
+17. La parola d’ordine
+18. La prova generale
+19. La tua B.
+20. La seconda pagina
+21. Le domande di una bambina
+22. Prima della festa
+23. Il film di Nora
+24. Un secondo di margine
+25. Il francobollo vero
+
+**Trama.** Nora Rizzi torna a Trieste per preparare una nuova versione del film che suo padre ha dedicato alla famiglia. Fra i ricordi del cinema Stella trova un pacco di lettere con i francobolli disegnati a mano. Per capire a chi erano destinate deve riascoltare una vecchia trasmissione radiofonica, interrogare chi ha partecipato alle riprese e riprendere una conversazione interrotta cinque anni prima con Luca.
+
+**Contenuti e uso.** In Impostazioni scegliere B2. Da Storie aprire Le lettere mai spedite e scegliere la lettura libera o lo studio. L’indice permette di selezionare ciascuna delle 100 unità, quattro per capitolo. Il testo contiene 31.382 parole, da 301 a 338 per unità, contando per spazi senza i titoli. Le 600 voci di glossario includono le ricorrenze. I 400 blocchi richiedono 1.000 risposte, suddivise in 400 completamenti, 200 traduzioni dall’inglese con varianti, 200 correzioni e 200 domande di comprensione. Spiegazioni in entrambe le lingue e collegamenti grammaticali. Nuove schede sul trapassato prossimo, sul condizionale presente e sulle particelle ne e ci. Il confronto delle traduzioni usa varianti predefinite e consente l’autovalutazione.
+
+**Modifiche e verifiche.** Aggiunti lettere-data.js e tests/romanzo-b2.test.cjs. Aggiornati index.html, app.js, study.js e grammar-data.js. Nessuna modifica ai dati dei romanzi precedenti, alla biblioteca, allo stile o alle chiavi di salvataggio. Eseguire `node --test tests/romanzo-a2.test.cjs tests/romanzo-b1.test.cjs tests/romanzo-b2.test.cjs` per i 263 test strutturali. In Chrome locale con profili temporanei verificati i tre percorsi, le 100 lezioni B2 con risposte principali, alternative e sbagliate, i collegamenti a 19 argomenti e il ritorno alle risposte, il cambio di lingua, l’indice anche a 360 px e il conteggio di 260 lezioni con A2 e B1 già completati. Il test a 360 px usa un riquadro nel browser desktop. Restano da effettuare il collaudo con dispositivi fisici e una revisione indipendente con lettori del livello previsto.
+
+**Prossimi lavori.** Rimane il romanzo C1. Restano aperti copertine definitive, manuali, backup e ripristino. Account e sincronizzazione da discutere. Il punto di ripristino del codice precedente è 0e5d3a9 e non comprende i dati personali salvati nel browser.

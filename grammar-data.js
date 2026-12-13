@@ -704,3 +704,118 @@ const grammarTopics=[
     "answer": 0
   }
 ];
+
+/* Schede di supporto alle lezioni B2. */
+grammarTopics.push(...[
+  {
+    "id": "pluperfect",
+    "category": "verbs",
+    "level": "B2",
+    "title": [
+      "Trapassato prossimo",
+      "Past perfect"
+    ],
+    "rule": [
+      "Per un fatto già concluso prima di un altro momento passato, usa l’imperfetto di essere o avere e il participio. Con lo stesso soggetto, dopo «di» o «dopo» si può usare l’infinito passato.",
+      "For an event completed before another past point, use imperfect essere or avere and a past participle. With the same subject, di or dopo can take a perfect infinitive."
+    ],
+    "forms": "avevo letto, eri uscita, avevano scritto, aver capito, essere partiti",
+    "examples": [
+      [
+        "Luca aveva già venduto il furgone.",
+        "Luca had already sold the van."
+      ],
+      [
+        "Quando sono arrivata, le ragazze erano uscite.",
+        "When I arrived, the girls had left."
+      ],
+      [
+        "Dopo aver letto, spense la luce.",
+        "After reading, she turned off the light."
+      ]
+    ],
+    "error": "Nora era partito → Nora era partita.",
+    "why": "With essere the participle agrees with Nora.",
+    "question": "Quando arrivai, loro ___ già uscite.",
+    "options": [
+      "avevano",
+      "erano",
+      "era"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "conditional-simple",
+    "category": "verbs",
+    "level": "B2",
+    "title": [
+      "Condizionale presente",
+      "Present conditional"
+    ],
+    "rule": [
+      "Usa il condizionale per una richiesta cortese, una preferenza o la conseguenza di una condizione ipotetica. Dopo un modale si può usare un infinito presente o passato.",
+      "Use the conditional for polite requests, preferences or the result of a hypothetical condition. A modal may take a present or perfect infinitive."
+    ],
+    "forms": "vorrei, vorresti, vorrebbe, vorremmo, vorreste, vorrebbero",
+    "examples": [
+      [
+        "Vorrei vedere il quaderno.",
+        "I would like to see the notebook."
+      ],
+      [
+        "Potrebbe aver frainteso.",
+        "She might have misunderstood."
+      ],
+      [
+        "Se potessi, resterei.",
+        "If I could, I would stay."
+      ]
+    ],
+    "error": "Se potrei, verrei → Se potessi, verrei.",
+    "why": "Use the imperfect subjunctive for this condition and the conditional for its result.",
+    "question": "Noi ___ restare, se possibile.",
+    "options": [
+      "vorrei",
+      "vorreste",
+      "vorremmo"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "ne-ci",
+    "category": "pronouns",
+    "level": "B2",
+    "title": [
+      "Le particelle ne e ci",
+      "Ne and ci"
+    ],
+    "rule": [
+      "Ne può sostituire espressioni introdotte da «di» e riprendere una quantità. Ci può indicare un luogo o far parte di verbi come volerci. Davanti a ne, ci diventa ce.",
+      "Ne can replace a di phrase or refer to a quantity. Ci can indicate place or occur in verbs like volerci. Before ne, ci becomes ce."
+    ],
+    "forms": "ne parlo, ne ho due, ci vado, ce ne sono tre",
+    "examples": [
+      [
+        "Di copie ne ho tre.",
+        "I have three copies."
+      ],
+      [
+        "A Milano ci torno spesso.",
+        "I often go back to Milan."
+      ],
+      [
+        "Quanti posti liberi? Ce ne sono due.",
+        "How many seats are free? There are two."
+      ]
+    ],
+    "error": "Ci ne sono tre → Ce ne sono tre.",
+    "why": "Ci changes to ce before ne.",
+    "question": "Di lettere Nora ___ ha trovate molte.",
+    "options": [
+      "ne",
+      "le",
+      "gli"
+    ],
+    "answer": 0
+  }
+]);
