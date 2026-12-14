@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.16 — 13 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.17 — 14 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -66,7 +66,7 @@ Dimensionamento indicativo, non impegno definitivo:
 
 Totale orientativo: 90 capitoli, 360 lezioni, 1.440 blocchi di esercizi. Verificare che durata e difficoltà siano compatibili con sessioni brevi, specialmente B2/C1; nessuna scadenza. La suddivisione in unità di lettura può comprendere più paragrafi brevi.
 
-Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; A2, B1 e B2 sono completi. Resta da realizzare C1 con i relativi esercizi.
+Ogni storia: copertina, sinossi, livello, indice, due azioni separate «Continua a leggere» e «Studia con questa storia». Avanzamento di lettura indipendente da quello didattico. Chat appunti anche per i romanzi originali. Parole evidenziate con significato, traduzione inglese, categoria, esempio e salvataggio nel vocabolario. Preparare contenuti separati dal codice per consentire nuove storie senza riscrivere il motore dell'app. Pianificare e revisionare grammatica, lessico, continuità narrativa, difficoltà e risposte per ciascuna unità; A2, B1, B2 e C1 sono completi con i relativi esercizi.
 
 ## 6. Biblioteca personale
 L'utente può aggiungere libri PDF e altri materiali compatibili, che ha diritto di utilizzare. Lettore con pagine, zoom, schermo intero, segnalibro automatico. Layout indicativo 70% lettore e 30% appunti su PC, pannello apribile/chiudibile su telefono. Chat appunti cronologica, non IA, associata al libro e possibilmente alla pagina; possibilità di trasferire parole al vocabolario. Verificare formati, gestione file, limiti di spazio, sincronizzazione e recupero dei documenti. Non incorporare materiale protetto senza autorizzazione.
@@ -302,3 +302,39 @@ Approvato dall'utente il banner verde giada chiaro con onde bianche e rosse sfum
 **Modifiche e verifiche.** Aggiunti lettere-data.js e tests/romanzo-b2.test.cjs. Aggiornati index.html, app.js, study.js e grammar-data.js. Nessuna modifica ai dati dei romanzi precedenti, alla biblioteca, allo stile o alle chiavi di salvataggio. Eseguire `node --test tests/romanzo-a2.test.cjs tests/romanzo-b1.test.cjs tests/romanzo-b2.test.cjs` per i 263 test strutturali. In Chrome locale con profili temporanei verificati i tre percorsi, le 100 lezioni B2 con risposte principali, alternative e sbagliate, i collegamenti a 19 argomenti e il ritorno alle risposte, il cambio di lingua, l’indice anche a 360 px e il conteggio di 260 lezioni con A2 e B1 già completati. Il test a 360 px usa un riquadro nel browser desktop. Restano da effettuare il collaudo con dispositivi fisici e una revisione indipendente con lettori del livello previsto.
 
 **Prossimi lavori.** Rimane il romanzo C1. Restano aperti copertine definitive, manuali, backup e ripristino. Account e sincronizzazione da discutere. Il punto di ripristino del codice precedente è c25c504 e non comprende i dati personali salvati nel browser.
+
+### 14/12/2026 — v0.17 · L’ombra del passato completo
+
+Un romanzo per livello. Con le 100 lezioni C1 il percorso comprende 360 lezioni in 90 capitoli. Il thriller storico C1 si svolge nella San Giusto immaginaria del 2026 e del 1954.
+
+1. Due ombre
+2. La pesa vecchia
+3. Un nome sullo schermo
+4. La fotografia di domani
+5. Sette scarpe sinistre
+6. Quanto pesa un ragazzo?
+7. Il pane del ventitré
+8. La squadra scomparsa
+9. Il magazzino sul fiume
+10. La figlia del pesatore
+11. Sotto la barca
+12. Il debito di Olindo
+13. Le stelle del mantello
+14. La copia di Bologna
+15. Il pittore della fornace
+16. Il braccio del santo
+17. I nomi degli allori
+18. Il canale vecchio
+19. Sette nomi nuovi
+20. Gli ultimi due
+21. La matrice
+22. Il peso di una firma
+23. Il guanto rovesciato
+24. La casa dei marchesi
+25. Due minuti di vantaggio
+
+**Contenuti C1.** 36112 parole, da 350 a 394 per unità. Ogni capitolo comprende quattro unità. Le 600 voci di glossario includono le ricorrenze. I 400 blocchi contengono 400 completamenti, 200 traduzioni con varianti, 200 correzioni e 200 domande di comprensione. Le spiegazioni sono in italiano e inglese con rimandi al manuale. Le traduzioni mantengono le risposte predefinite e l’autovalutazione.
+
+**Integrazione.** Aggiunti ombra-data.js e tests/romanzo-c1.test.cjs. Aggiornati index.html, app.js e study.js. Restano invariati i romanzi precedenti, le chiavi di salvataggio, lo stile e la biblioteca. Il punto di ripristino del codice precedente è cb8dfbc, senza dati personali del browser. Copertine, ampliamento dei manuali, backup e ripristino rimangono aperti. Account e sincronizzazione da discutere.
+
+**Verifiche.** Tutti i 364 test strutturali dei quattro romanzi superati con `node --test tests/romanzo-*.test.cjs`. Il controllo C1 ricostruisce anche i brani di completamento e li confronta col racconto. In Chrome locale con profili temporanei verificati i quattro percorsi, le 100 lezioni C1 con risposte principali, alternative ed errate, il cambio di lingua, i rimandi a 13 argomenti grammaticali con rientro negli esercizi, l’indice in un riquadro di 360 px e il conteggio di 360 lezioni con i tre livelli precedenti già completati. Restano da effettuare una lettura indipendente di livello C1 e prove su dispositivi fisici.
