@@ -60,3 +60,5 @@ body{isolation:isolate;background:var(--paper)}
 .book-tools .small,.book-tools select{grid-column:1/-1;width:100%;margin:0}
 .book-tools .btn{white-space:normal;min-width:0;margin:0;padding-inline:6px}
 @container(max-width:360px){.story .book-art{grid-row:1}.story .book-blurb{grid-column:1/-1}.story h3{font-size:1.25em}}
+
+.backup-panel{margin-top:16px;overflow-wrap:anywhere}.library-book{display:flex;gap:16px;align-items:flex-start;overflow-wrap:anywhere}.library-book .cover{flex:0 0 24%;max-width:100px;overflow:hidden;border-radius:6px;color:white}.library-book>div{min-width:0}.library-book img{width:100%;display:block}

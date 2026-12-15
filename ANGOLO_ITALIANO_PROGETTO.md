@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.19 — 15 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.20 — 15 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -348,3 +348,11 @@ Quattro copertine originali in covers, sinossi IT/EN e indice dei capitoli per l
 20 nuove schede, cinque per livello, per un totale di 42. A2 include riflessivi, possessivi, modali, frequenza e luoghi. B1 comprende futuro, imperativo, relativi, forma progressiva e plurali irregolari. B2 introduce congiuntivo imperfetto e passato, passivo, possibilità e concessione. C1 approfondisce congiuntivo trapassato, relativo possessivo, discorso indiretto, passato remoto e subordinate implicite.
 
 Spiegazioni bilingui degli errori comuni, ricerca estesa agli errori, frase completa dopo una risposta corretta. Aggiornati 318 rimandi nei romanzi senza modificare testi, risposte e dati personali. Verificati 407 test con node --test tests/*.test.cjs, le 42 schede in entrambe le lingue in Chrome, filtri, ricerca, 360 lezioni e ritorno da 20 argomenti C1. Versione precedente 7f5cc86. Restano la revisione didattica indipendente e il collaudo su dispositivi fisici.
+
+### 15/12/2026 — v0.20 · Backup locale
+
+In Impostazioni, Scarica backup crea un file personale .forj non cifrato. Include preferenze, parole, appunti, stato di lettura e studio, risposte salvate, errori, biblioteca e PDF. Per trasferirlo chiudere le altre schede di ForJ, scaricare prima una copia della destinazione e scegliere il file da importare. Dopo i controlli si può annullare o confermare la sostituzione integrale. Nessuna fusione, sincronizzazione o copia automatica. Conservare il file al sicuro e usare solo copie fidate.
+
+Archivio FORJ0001 con metadati JSON fino a 64 MiB, PDF binari e controlli SHA-256 per rilevare danni accidentali. Ripristino IndexedDB in una transazione con recupero delle due chiavi locali in caso di annullamento. I due archivi del browser non offrono una transazione unica in caso di arresto improvviso. Corretto anche lo stile delle schede PDF dopo la separazione da Storie.
+
+407 test Node superati. Test tests/backup.browser.js in Chrome isolato con archivio vuoto, dati sintetici, allegato binario di prova, riepilogo, annullamento, file danneggiati, recupero e simulazione di quota esaurita. Da verificare su dispositivi fisici e con biblioteche voluminose. Versione precedente 8f5b4b5.
