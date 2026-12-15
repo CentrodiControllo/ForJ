@@ -35,3 +35,35 @@ test('Encrypted data bound to device secret and object ID',async()=>{
   sealed[13]^=1
   await assert.rejects(key.open('pdf',sealed))
 })
+test('Cloud archive: chunks, PDF reuse, stale writes and authenticated restore',async()=>{
+  const {archive}=await import('../archive.mjs')
+  const files=new Map()
+  let head=''
+  const service=await archive('a'.repeat(64),async r=>{
+    if(r.action==='head')return {ok:true,id:head}
+    if(r.action==='get')return {ok:true,data:files.get(r.id)}
+    if(r.action==='commit'&&r.base!==head)return {ok:false,conflict:true}
+    const id=String(files.size)
+    files.set(id,r.data)
+    if(r.action==='commit')head=id
+    return {ok:true,id}
+  })
+  const pdf=new Uint8Array(2150000)
+  function file(n){
+    const meta=JSON.stringify({n,books:[{size:pdf.length}]})
+    const header=new Uint8Array(44)
+    new DataView(header.buffer).setUint32(8,meta.length)
+    return new Blob([header,meta,pdf])
+  }
+  await assert.rejects(service.download(),/empty/)
+  const state=await service.save(file(1))
+  assert.equal(files.size,4)
+  assert.equal(await service.save(file(1),state),state)
+  await service.save(file(2),state)
+  assert.equal(files.size,6)
+  await assert.rejects(service.save(file(3),state),/conflict/)
+  const restored=await service.download()
+  assert.deepEqual(await restored.file.arrayBuffer(),await file(2).arrayBuffer())
+  files.set('1',files.get('2'))
+  await assert.rejects(service.download())
+})

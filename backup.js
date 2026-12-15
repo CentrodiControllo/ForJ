@@ -122,12 +122,17 @@ function markup(){
   return `<section class="card backup-panel" id="cloud-panel">
 
     <h3>ForJ Cloud</h3>
-    <p class="small">${tr('Solo abbinamento. Il salvataggio automatico non è ancora attivo. Continua a scaricare i backup.','Pairing only. Automatic saving is not yet active. Keep downloading backups.')}</p>
+    <p class="small">${tr('Il backup automatico verifica le modifiche ogni minuto con ForJ aperto e online. Il ripristino è manuale. Le copie precedenti restano su Drive.','Automatic backup checks for changes every minute while ForJ is open and online. Restore manually. Older copies stay on Drive.')}</p>
     <input type="password" id="cloud-input" autocomplete="off" spellcheck="false">
     <div class="study-actions"><button class="btn" id="cloud-submit"></button>
     <button class="btn secondary" id="cloud-mode"></button>
     <button class="btn secondary" style="display:none" id="cloud-key">${tr('Mostra chiave di recupero','Show recovery key')}</button></div>
     <p role="status" id="cloud-status"></p>
+    <div hidden id="cloud-backups"><div class="study-actions">
+      <button class="btn"></button>
+      <button class="btn secondary">${tr('Salva ora','Back up now')}</button>
+      <button class="btn secondary">${tr('Ripristina da Drive','Restore from Drive')}</button>
+    </div><p role="status"></p></div>
   </section><section class="card backup-panel">
     <h3>${tr('Backup e ripristino','Backup and restore')}</h3>
     <p>${tr('Salva preferenze, lezioni, risposte, segnalibri, vocabolario, PDF e appunti in un file .forj. Per trasferirli, apri questo menu sul nuovo dispositivo.','Save preferences, lessons, answers, bookmarks, vocabulary, PDFs and notes in a .forj file. To transfer them, open this menu on the new device.')}</p>
@@ -192,5 +197,5 @@ function summary({preferences:p,study:s,books,created}){
     ((p.words||[]).length+(p.personalWords||[]).length)+tr(' parole',' words'),
     books.length+' PDF',books.reduce((sum,b)=>sum+b.notes.length,0)+tr(' appunti',' notes')].join(' · ')
 }
-return {markup,mount,create,inspect,restore}
+return {markup,mount,create,inspect,restore,summary}
 })()

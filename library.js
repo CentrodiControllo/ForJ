@@ -6,7 +6,7 @@ async function thumbnail(file){let doc;try{doc=await openPdf(file);const pg=awai
 let dbPromise, current=null, objectUrl=null, generation=0, query='', category='', favOnly=false;
 const tr=(a,b)=>settings.lang==='it'?a:b;
 const db=()=>dbPromise ||= new Promise((resolve,reject)=>{const req=indexedDB.open('ForJ.library.v1',1);req.onupgradeneeded=()=>req.result.createObjectStore('books',{keyPath:'id'});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});
-async function op(mode,action){const d=await db();return new Promise((resolve,reject)=>{const tx=d.transaction('books',mode);const req=action(tx.objectStore('books'));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});}
+async function op(mode,action){const d=await db();return new Promise((resolve,reject)=>{const tx=d.transaction('books',mode);const req=action(tx.objectStore('books'));tx.oncomplete=()=>{if(mode==='readwrite')try{localStorage.setItem('ForJ.library.change',String(Date.now()))}catch{}resolve(req.result)};tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});}
 const all=()=>op('readonly',s=>s.getAll()), get=id=>op('readonly',s=>s.get(id)), put=b=>op('readwrite',s=>s.put(b)), del=id=>op('readwrite',s=>s.delete(id));
 function el(tag,txt,cls){const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;return n}
 function button(txt,fn,cls='secondary'){const b=el('button',txt,'btn '+cls);b.type='button';b.onclick=()=>Promise.resolve().then(fn).catch(error);return b}

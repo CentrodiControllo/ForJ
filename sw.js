@@ -1,6 +1,6 @@
 // Only cache the public resources of this application.
 const prefix = 'forj-offline-' + self.registration.scope + ':'
-const version = '0.22'
+const version = '0.23'
 const cacheName = prefix + version
 const root = new URL(self.registration.scope)
 const index = new URL('index.html', root).href
@@ -8,7 +8,7 @@ const assets = [
   'index.html','manifest.webmanifest','icon.svg',
   ...[180,192,512,'maskable'].map(n=>'icons/book-'+n+'.png'),
   ...['a2','b1','b2','c1'].map(level=>'covers/'+level+'.jpg'),
-  'style.css?v=0.20','library.js?v=0.21','study.js?v=0.20','backup.js?v=0.22','cloud.mjs','sync-crypto.mjs',
+  'style.css?v=0.20','library.js?v=0.23','study.js?v=0.20','backup.js?v=0.23','cloud.mjs','archive.mjs','sync-crypto.mjs',
   'app.js?v=0.21','pwa.js?v=0.21','vocab.js?v=0.8','grammar.js?v=0.19',
   ...['lessons','napoli','lettere','ombra','grammar'].map(name=>name+'-data.js?v=0.19'),
   'vendor/pdfjs/build/pdf.min.mjs','vendor/pdfjs/build/pdf.worker.min.mjs',
