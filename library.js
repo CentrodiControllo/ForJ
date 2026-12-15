@@ -1,7 +1,7 @@
 /* ForJ: biblioteca locale, isolata da Quality Library. */
 const bookLibrary=(()=>{
-let pdfModule, activePdf=null; const pdfBase='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/5.4.149';
-async function openPdf(file){const lib=await (pdfModule ||= import(pdfBase+'/pdf.min.mjs').catch(e=>{pdfModule=null;throw e}));lib.GlobalWorkerOptions.workerSrc=pdfBase+'/pdf.worker.min.mjs';return lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false,enableXfa:false}).promise}
+let pdfModule, activePdf=null; const pdfRoot=new URL('./vendor/pdfjs/',document.baseURI).href, pdfBase=pdfRoot+'build';
+async function openPdf(file){const lib=await (pdfModule ||= import(pdfBase+'/pdf.min.mjs').catch(e=>{pdfModule=null;throw e}));lib.GlobalWorkerOptions.workerSrc=pdfBase+'/pdf.worker.min.mjs';return lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false,enableXfa:false,standardFontDataUrl:pdfRoot+"standard_fonts/",wasmUrl:pdfRoot+"wasm/"}).promise}
 async function thumbnail(file){let doc;try{doc=await openPdf(file);const pg=await doc.getPage(1),vp=pg.getViewport({scale:1}),v=pg.getViewport({scale:180/vp.width}),c=document.createElement('canvas');c.width=Math.ceil(v.width);c.height=Math.ceil(v.height);await pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise;return c.toDataURL('image/jpeg',.78)}catch{return null}finally{if(doc)await doc.destroy().catch(()=>{})}}
 let dbPromise, current=null, objectUrl=null, generation=0, query='', category='', favOnly=false;
 const tr=(a,b)=>settings.lang==='it'?a:b;

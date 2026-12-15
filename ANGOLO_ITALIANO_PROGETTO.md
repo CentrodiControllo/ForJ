@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.20 — 15 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.21 — 15 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -356,3 +356,9 @@ In Impostazioni, Scarica backup crea un file personale .forj non cifrato. Includ
 Archivio FORJ0001 con metadati JSON fino a 64 MiB, PDF binari e controlli SHA-256 per rilevare danni accidentali. Ripristino IndexedDB in una transazione con recupero delle due chiavi locali in caso di annullamento. I due archivi del browser non offrono una transazione unica in caso di arresto improvviso. Corretto anche lo stile delle schede PDF dopo la separazione da Storie.
 
 407 test Node superati. Test tests/backup.browser.js in Chrome isolato con archivio vuoto, dati sintetici, allegato binario di prova, riepilogo, annullamento, file danneggiati, recupero e simulazione di quota esaurita. Da verificare su dispositivi fisici e con biblioteche voluminose. Versione precedente 8f5b4b5.
+
+### 15/12/2026 — v0.21 · Installazione e accesso offline
+
+Manifest e icone derivate dal logo, guida IT/EN in Impostazioni, stato offline e aggiornamento su richiesta quando una nuova versione è in attesa. Aprire il sito online la prima volta e attendere la conferma in Impostazioni. La cache comprende 43 risorse pubbliche sotto il percorso di ForJ. Il lettore usa file locali da pdfjs-dist 5.4.149 (npm), con licenze nella cartella vendor/pdfjs. PDF personali, appunti e progressi restano negli archivi locali. La cancellazione dei dati del sito può rimuoverli. Usare il backup prima di cambiare ambiente. Nessuna sincronizzazione.
+
+Per ogni nuova distribuzione incrementare version in sw.js, aggiornare i riferimenti in assets insieme a index.html e verificare con node --test tests/*.test.cjs. Una nuova versione deve completare il caricamento prima di subentrare. In Chrome isolato verificati installabilità, passaggio offline, copertine, apertura di un PDF di prova e aggiornamento simulato con mantenimento di livello, lezione completata e libro. Installazione su dispositivi fisici ancora da verificare. Versione precedente dc49de3. Per tornare al codice precedente aggiornare anche il service worker attivo.

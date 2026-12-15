@@ -1,0 +1,32 @@
+{
+  "name": "L'angolo Italiano di J",
+  "short_name": "Italiano di J",
+  "description": "Italiano da A2 a C1 con romanzi, lezioni e biblioteca personale.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ed",
+  "theme_color": "#00683e",
+  "icons": [
+    {
+      "src": "icons/book-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/book-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/book-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
