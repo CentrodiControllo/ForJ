@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.18 — 15 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.19 — 15 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -342,3 +342,9 @@ Un romanzo per livello. Con le 100 lezioni C1 il percorso comprende 360 lezioni 
 ### 15/12/2026 — v0.18 · Storie illustrate
 
 Quattro copertine originali in covers, sinossi IT/EN e indice dei capitoli per la lettura libera. La scelta di un capitolo aggiorna il segnalibro senza assegnare completamenti. Nessuna modifica alle lezioni o alle chiavi di salvataggio. Verificati 364 test, 90 aperture in ciascuna lingua in Chrome e resa grafica desktop e in un riquadro di 360 px. Ripristino del codice alla versione 5f2aa89.
+
+### 15/12/2026 — v0.19 · Manuale grammaticale bilingue
+
+20 nuove schede, cinque per livello, per un totale di 42. A2 include riflessivi, possessivi, modali, frequenza e luoghi. B1 comprende futuro, imperativo, relativi, forma progressiva e plurali irregolari. B2 introduce congiuntivo imperfetto e passato, passivo, possibilità e concessione. C1 approfondisce congiuntivo trapassato, relativo possessivo, discorso indiretto, passato remoto e subordinate implicite.
+
+Spiegazioni bilingui degli errori comuni, ricerca estesa agli errori, frase completa dopo una risposta corretta. Aggiornati 318 rimandi nei romanzi senza modificare testi, risposte e dati personali. Verificati 407 test con node --test tests/*.test.cjs, le 42 schede in entrambe le lingue in Chrome, filtri, ricerca, 360 lezioni e ritorno da 20 argomenti C1. Versione precedente 7f5cc86. Restano la revisione didattica indipendente e il collaudo su dispositivi fisici.

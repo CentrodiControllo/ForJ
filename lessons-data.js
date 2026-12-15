@@ -1940,7 +1940,7 @@ const italianUnits=[
       "translate": {
         "items": [
           {
-            "grammar": "prepositions",
+            "grammar": "places",
             "prompt": "My brother works in London.",
             "answers": [
               "Mio fratello lavora a Londra",
@@ -2286,7 +2286,7 @@ const italianUnits=[
       "translate": {
         "items": [
           {"prompt":"Paolo chooses the tomatoes","answers":["Paolo sceglie i pomodori","Paolo sta scegliendo i pomodori"],"grammar":"articles","why":["«i pomodori» — Il nome è maschile plurale. Qui richiede «i».","«i pomodori» — The noun is masculine plural. Here it takes “i”."]},
-          {"grammar":"prepositions","prompt":"My phone is on the bedside table.","answers":["Il mio telefono è sul comodino","Il mio cellulare è sul comodino","Ho il telefono sul comodino","Ho il cellulare sul comodino","Sul comodino c’è il mio telefono"],"why":["Si dice il mio telefono. Su e il si uniscono in sul.","Use il mio telefono. Su and il contract to sul."]}
+          {"grammar": "possessive","prompt":"My phone is on the bedside table.","answers":["Il mio telefono è sul comodino","Il mio cellulare è sul comodino","Ho il telefono sul comodino","Ho il cellulare sul comodino","Sul comodino c’è il mio telefono"],"why":["Si dice il mio telefono. Su e il si uniscono in sul.","Use il mio telefono. Su and il contract to sul."]}
         ]
       },
       "correct": {
@@ -2822,7 +2822,7 @@ const italianUnits=[
       "translate": {
         "items": [
           {"prompt":"Oliver waits for the bus","answers":["Oliver aspetta l’autobus","Oliver sta aspettando l’autobus"],"why":["Dopo aspettare l’oggetto segue senza preposizione.","Aspettare takes a direct object without translating for."],"grammar":"direct"},
-          {"grammar":"present","prompt":"Where can I buy a cake?","answers":["Dove posso comprare una torta","Dove posso acquistare una torta","Dove posso prendere una torta","Dove posso comprare un dolce"],"why":["Dove chiede il luogo. Dopo posso si usa l’infinito senza preposizione.","Dove asks about the place. Posso takes an infinitive without a preposition."]}
+          {"grammar": "modals","prompt":"Where can I buy a cake?","answers":["Dove posso comprare una torta","Dove posso acquistare una torta","Dove posso prendere una torta","Dove posso comprare un dolce"],"why":["Dove chiede il luogo. Dopo posso si usa l’infinito senza preposizione.","Dove asks about the place. Posso takes an infinitive without a preposition."]}
         ]
       },
       "correct": {
@@ -3663,7 +3663,7 @@ const italianUnits=[
       "translate": {
         "items": [
           {"prompt":"Elena reads the signs","answers":["Elena legge i cartelli","Elena legge i cartellini"],"grammar":"articles","why":["«i cartelli» — Il nome è maschile plurale. Qui richiede «i».","«i cartelli» — The noun is masculine plural. Here it takes “i”."]},
-          {"grammar":"expressions","prompt":"My brother can’t eat walnuts.","answers":["Mio fratello non può mangiare le noci","Mio fratello non può mangiare noci","Mio fratello non può mangiare delle noci"],"why":["Non precede può. Dopo il verbo modale viene l’infinito.","Non comes before può. The modal verb takes an infinitive."]}
+          {"grammar": "modals","prompt":"My brother can’t eat walnuts.","answers":["Mio fratello non può mangiare le noci","Mio fratello non può mangiare noci","Mio fratello non può mangiare delle noci"],"why":["Non precede può. Dopo il verbo modale viene l’infinito.","Non comes before può. The modal verb takes an infinitive."]}
         ]
       },
       "correct": {
@@ -4090,7 +4090,7 @@ const italianUnits=[
       "correct": {
         "items": [
           {"prompt":"La fetta è alto.","answers":["La fetta è alta."],"grammar":"adjectives","why":["L’aggettivo deve concordare con «La fetta». Qui la forma è «alta».","The adjective must agree with “La fetta” in gender and number. Use “alta”."]},
-          {"grammar":"adverbs","prompt":"Elena deve tornare prima molto delle cinque.","answers":["Elena deve tornare molto prima delle cinque"],"why":["Molto rafforza prima e lo precede.","Molto goes before prima to mean much earlier."]}
+          {"grammar": "frequency","prompt":"Elena deve tornare prima molto delle cinque.","answers":["Elena deve tornare molto prima delle cinque"],"why":["Molto rafforza prima e lo precede.","Molto goes before prima to mean much earlier."]}
         ]
       },
       "comprehend": {
