@@ -119,7 +119,16 @@ async function restore(data){
   })
 }
 function markup(){
-  return `<section class="card backup-panel">
+  return `<section class="card backup-panel" id="cloud-panel">
+
+    <h3>ForJ Cloud</h3>
+    <p class="small">${tr('Solo abbinamento. Il salvataggio automatico non è ancora attivo. Continua a scaricare i backup.','Pairing only. Automatic saving is not yet active. Keep downloading backups.')}</p>
+    <input type="password" id="cloud-input" autocomplete="off" spellcheck="false">
+    <div class="study-actions"><button class="btn" id="cloud-submit"></button>
+    <button class="btn secondary" id="cloud-mode"></button>
+    <button class="btn secondary" style="display:none" id="cloud-key">${tr('Mostra chiave di recupero','Show recovery key')}</button></div>
+    <p role="status" id="cloud-status"></p>
+  </section><section class="card backup-panel">
     <h3>${tr('Backup e ripristino','Backup and restore')}</h3>
     <p>${tr('Salva preferenze, lezioni, risposte, segnalibri, vocabolario, PDF e appunti in un file .forj. Per trasferirli, apri questo menu sul nuovo dispositivo.','Save preferences, lessons, answers, bookmarks, vocabulary, PDFs and notes in a .forj file. To transfer them, open this menu on the new device.')}</p>
     <p class="small">${tr('Il file è personale e non cifrato. Conservalo al sicuro e importa solo copie fidate. Chiudi le altre schede di ForJ prima di ripristinare.','This personal file is unencrypted. Keep it safe and only import trusted copies. Close other ForJ tabs before restoring.')}</p>
@@ -136,6 +145,8 @@ function markup(){
   </section>`
 }
 function mount(){
+  const panel=document.getElementById('cloud-panel')
+  if(panel)import('./cloud.mjs').then(m=>m.mountCloud(panel,tr)).catch(()=>panel.hidden=true)
   const el=id=>document.getElementById('backup-'+id)
   const status=el('status'),preview=el('preview'),file=el('file')
   const buttons=[el('save'),el('open'),el('cancel'),el('apply')]
