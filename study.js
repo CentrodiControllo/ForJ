@@ -28,6 +28,22 @@ const action=(text,attrs,cls='secondary')=>'<button type="button" class="btn '+c
 const unitLabel=u=>tr('Capitolo ','Chapter ')+u.chapter+' · '+tr('Paragrafo ','Paragraph ')+u.part;
 function draft(key){if(!state.drafts[key])state.drafts[key]={answers:{},checked:{},step:0};return state.drafts[key]}
 const draftKey=(u,mode,k)=>mode==='lesson'?u.id:'practice:'+u.id+':'+k;
+const blurbs=[
+  ['Oliver arriva a Napoli con una valigia blu e un biglietto per Sorrento. Il treno però parte domani. Per fortuna Elena ha tempo per un caffè.','Oliver arrives in Naples with a blue suitcase and a ticket to Sorrento. His train leaves tomorrow. Luckily, Elena has time for a coffee.'],
+  ['Lidia ha dieci giorni per svuotare la casa di Napoli. Dietro un armadio trova il Teatro Mercurio in miniatura. Perché suo padre le ha mentito per quattordici anni?','Lidia has ten days to clear out the Naples flat. Behind a wardrobe she finds a miniature Teatro Mercurio. Why has her father lied to her for fourteen years?'],
+  ['A nove anni Nora accettò di tagliare una scena dal film di famiglia in cambio di due giri sulle macchinine. Ora, sul treno per Trieste, le offrono novemila euro per rimetterla.','At nine, Nora agreed to cut a scene from the family film for two rides on the bumper cars. Now, on a train to Trieste, she’s offered nine thousand euros to put it back.'],
+  ['Nel dipinto che Jacopo Serra sta restaurando, un bambino proietta due ombre. Un vecchio sa perché. In cambio di un chiodo storto, gli dà appuntamento alla pesa di San Giusto.','In the painting Jacopo Serra is restoring, a boy casts two shadows. An old man knows why. He wants a crooked nail back and asks Jacopo to meet him at the San Giusto weighbridge.']
+]
+function chapterTitles(i){return [australianChapters,napoliChapters,lettereChapters,ombraChapters][i]}
+function storyCard(i){
+  const [level,title,it,en]=stories[i]
+  const chapters=unitsFor(i).filter(u=>u.part===1).map(u=>
+    '<option value="'+u.id+'">'+u.chapter+'. '+safe(chapterTitles(i)[u.chapter-1])+'</option>').join('')
+  return '<article class="card story"><img class="book-art" src="covers/'+level.toLowerCase()+'.jpg" width="512" height="768" alt="">'+
+    '<div><span class="tag">'+level+' · '+safe(tr(it,en))+'</span><h3 lang="it">'+safe(title)+'</h3></div>'+
+    '<p class="book-blurb">'+safe(tr(...blurbs[i]))+'</p><div class="book-tools">'+storyButtons(i)+
+    '<select data-unit-picker="read" aria-label="'+safe(tr('Indice di ','Contents of ')+title)+'"><option value="">'+tr('Vai al capitolo…','Go to chapter…')+'</option>'+chapters+'</select></div></article>'
+}
 function storyButtons(i){const us=unitsFor(i);if(!us.length)return '<p class="small">'+t('coming')+'</p><button class="btn secondary" disabled>'+t('readmode')+'</button> <button class="btn secondary" disabled>'+t('studymode')+'</button>';
 return '<p class="small">'+us.filter(u=>u.chapterEnd).length+tr(' capitoli · ',' chapters · ')+us.length+' '+tr('unità','units')+' · '+tr('lezioni completate: ','lessons completed: ')+us.filter(u=>state.done[u.id]).length+'</p>'+btn(t('readmode'),'readstory:'+i)+' '+btn(t('studymode'),'lesson:'+nextUnit(i).id)}
 const levelStory=()=>stories.findIndex(([level])=>level===settings.level);
@@ -39,7 +55,7 @@ function unitPicker(current,mode){
   const list=unitsFor(current.story)
   const chapters=[...new Set(list.map(x=>x.chapter))]
   const groups=chapters.map(number=>{
-    const chapterTitle=[australianChapters,napoliChapters,lettereChapters,ombraChapters][current.story]?.[number-1]||''
+    const chapterTitle=chapterTitles(current.story)?.[number-1]||''
     const label=tr('Capitolo ','Chapter ')+number+(chapterTitle?' · '+chapterTitle:'')
     const options=list.filter(x=>x.chapter===number).map(x=>{
       const title=x.title.replace((chapterTitle||'')+' · ','')
@@ -85,5 +101,5 @@ function onInput(e){const x=e.target;if(x.dataset.studyAnswer===undefined)return
 function onClick(e){const b=e.target.closest('button');if(!b)return;const a=b.dataset,u=italianUnits.find(x=>x.id===a.unit||x.id===a.studyFinish||x.id===a.readUnit||x.id===a.readFinish||x.id===a.studyRepeat);if(!u)return;let k=a.studyCheck||a.kind||a.studyReset,d=(a.studyStep!==undefined||a.studyCheck||a.studySelf!==undefined)?draft(draftKey(u,a.mode||'lesson',k)):null;if(a.studyRepeat){delete state.drafts[u.id];state.active=u.id;persist();navigate('practice:fill:'+u.id)}else if(a.studyStep!==undefined){d.step=Number(a.studyStep);state.active=u.id;persist();render();scrollTo(0,0)}else if(a.studyCheck){if(u.blocks[k].items.some((_,i)=>!String(d.answers[k]?.[i]||'').trim())){alert(tr('Completa tutte le risposte di questo esercizio.','Complete all answers in this exercise.'));return}d.checked[k]={};syncErrors(u,k,d);persist();render()}else if(a.studySelf!==undefined){d.checked[k][a.studySelf]='self';syncErrors(u,k,d);persist();render()}else if(a.studyFinish){state.done[u.id]=true;delete state.drafts[u.id];delete state.active;persist();navigate('lesson:'+nextUnit(u.story).id)}else if(a.studyReset){delete state.drafts[draftKey(u,'practice',k)];persist();render()}else if(a.studyWord!==undefined){const w=u.words[Number(a.studyWord)];if(w)addPersonalWord(w[0],w[1],stories[u.story][1])}else if(a.readUnit){const old=readingUnit(u.story);state.reading[u.story]=u.id;state.lastRead=u.story;const us=unitsFor(u.story),prev=us[us.indexOf(u)-1];if(prev&&old&&us.indexOf(old)<us.indexOf(u))state.read[prev.id]=true;persist();render();scrollTo(0,0)}else if(a.readFinish){state.read[u.id]=true;state.reading[u.story]=u.id;state.lastRead=u.story;persist();navigate('stories')}}
 function enter(base,sub){if(base==='lesson'){const u=italianUnits.find(x=>x.id===sub)||active();if(u&&!state.done[u.id]){state.active=u.id;persist()}}else if(base==='readstory'&&unitsFor(Number(sub)).length){state.lastRead=Number(sub);persist()}}
 document.addEventListener('input',onInput);document.addEventListener('change',onInput);document.addEventListener('click',onClick);
-return {storyButtons,homeLesson,homeRead,readView,lessonView,practiceView,reviewView,progressView,count,chapterCount,enter};
+return {storyCard,storyButtons,homeLesson,homeRead,readView,lessonView,practiceView,reviewView,progressView,count,chapterCount,enter};
 })();

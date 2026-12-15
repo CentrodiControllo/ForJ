@@ -2,7 +2,7 @@
 *By P.*
 
 ## Documento unico di progetto
-Versione 0.17 — 14 dicembre 2026 — Stato effettivo nel registro finale
+Versione 0.18 — 15 dicembre 2026 — Stato effettivo nel registro finale
 
 Questo documento è il riferimento unico per sviluppo, manutenzione, registro delle attività e manuali. Aggiornare le sezioni interessate dopo ogni modifica e collaudo. Non confondere le funzionalità progettate con quelle effettivamente implementate.
 
@@ -338,3 +338,7 @@ Un romanzo per livello. Con le 100 lezioni C1 il percorso comprende 360 lezioni 
 **Integrazione.** Aggiunti ombra-data.js e tests/romanzo-c1.test.cjs. Aggiornati index.html, app.js e study.js. Restano invariati i romanzi precedenti, le chiavi di salvataggio, lo stile e la biblioteca. Il punto di ripristino del codice precedente è cb8dfbc, senza dati personali del browser. Copertine, ampliamento dei manuali, backup e ripristino rimangono aperti. Account e sincronizzazione da discutere.
 
 **Verifiche.** Tutti i 364 test strutturali dei quattro romanzi superati con `node --test tests/romanzo-*.test.cjs`. Il controllo C1 ricostruisce anche i brani di completamento e li confronta col racconto. In Chrome locale con profili temporanei verificati i quattro percorsi, le 100 lezioni C1 con risposte principali, alternative ed errate, il cambio di lingua, i rimandi a 13 argomenti grammaticali con rientro negli esercizi, l’indice in un riquadro di 360 px e il conteggio di 360 lezioni con i tre livelli precedenti già completati. Restano da effettuare una lettura indipendente di livello C1 e prove su dispositivi fisici.
+
+### 15/12/2026 — v0.18 · Storie illustrate
+
+Quattro copertine originali in covers, sinossi IT/EN e indice dei capitoli per la lettura libera. La scelta di un capitolo aggiorna il segnalibro senza assegnare completamenti. Nessuna modifica alle lezioni o alle chiavi di salvataggio. Verificati 364 test, 90 aperture in ciascuna lingua in Chrome e resa grafica desktop e in un riquadro di 360 px. Ripristino del codice alla versione 5f2aa89.
